@@ -73,6 +73,7 @@
 | GDP Prediction | regression, time series basics | [View](./GDP%20Prediction) |
 | Startup_Profit_Prediction | Multiple Linear Regression | [View](./Startup_Profit_Prediction) |
 | Rating_Prediction | regression, pandas | [View](./Rating_Prediction) |
+| Course Lab R41-T041: Concrete Strength (Data Contract) | regression data contract, schema validation, synthetic verification | [View](./course-labs/r41-t041) |
 | Spam Mail Classifier | NLP, Naive Bayes, NLTK | [View](./Spam%20Mail%20Classifier) |
 | Spam Mail Detection | NLP, classification | [View](./Spam%20Mail%20Detection) |
 | Fake_News_Detection | NLP, TF-IDF, classification | [View](./Fake_News_Detection) |
