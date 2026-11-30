@@ -1,0 +1,82 @@
+{
+  "task": "R41-T046",
+  "student": "Khyati Chandrakar (2601010186)",
+  "project_section": "Taiwan credit default - gradient boosting",
+  "data_origin": "synthetic_smoke_fixture_not_real_taiwan_credit_dataset",
+  "claim_scope": "pipeline_interface_verification_only_not_real_world_performance",
+  "tool_versions": {
+    "python": "3.14.7",
+    "unittest": "Python 3.14.7 stdlib",
+    "git": "2.54.0 (Apple Git-157)",
+    "os": "Darwin 27.2.0 arm64",
+    "external_packages_required": "none (stdlib only)"
+  },
+  "inputs": {
+    "fixture_path": "course-labs/r41-t046/fixture.csv",
+    "schema": ["record_id", "group_id", "x1", "x2", "label", "data_origin"],
+    "row_count": 8,
+    "x1": [0, 1, 2, 3, 4, 5, 6, 7],
+    "x2": [1, 1, 1, 1, 1, 1, 1, 1],
+    "label": [0, 0, 0, 0, 1, 1, 1, 1],
+    "split_design": {
+      "train": ["rec-00", "rec-01", "rec-04", "rec-05"],
+      "validation": ["rec-02", "rec-06"],
+      "test": ["rec-03", "rec-07"]
+    },
+    "hyperparameters": {
+      "seed": 42,
+      "n_steps": 5,
+      "learning_rate": 0.5,
+      "max_samples_cap": 32,
+      "max_update_steps_cap": 20
+    }
+  },
+  "expected_vs_actual": [
+    {
+      "check": "test_count",
+      "expected": 7,
+      "actual": 7,
+      "status": "PASS"
+    },
+    {
+      "check": "recorded_step_count",
+      "expected": 5,
+      "actual": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "prediction_shapes",
+      "expected": {"train": [4], "validation": [2], "test": [2]},
+      "actual": {"train": [4], "validation": [2], "test": [2]},
+      "status": "PASS"
+    },
+    {
+      "check": "probability_shapes",
+      "expected": {"train": [4, 2], "validation": [2, 2], "test": [2, 2]},
+      "actual": {"train": [4, 2], "validation": [2, 2], "test": [2, 2]},
+      "status": "PASS"
+    },
+    {
+      "check": "finite_losses_and_monotonic_train_loss",
+      "expected": "all finite, train loss_history[-1] < loss_history[0]",
+      "actual": {
+        "loss_history": [0.540306, 0.432489, 0.354259, 0.296025, 0.251669],
+        "validation_log_loss": 0.251669,
+        "test_log_loss": 0.877254
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "naive_baseline_explicitly_labelled",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "check": "deliberate_failure_exit_code",
+      "expected": "non-zero (1)",
+      "actual": 1,
+      "status": "PASS"
+    }
+  ]
+}

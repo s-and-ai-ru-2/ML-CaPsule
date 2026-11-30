@@ -59,6 +59,7 @@
 | Random Oversampler | imbalanced-learn, SMOTE | [View](./Random%20Oversampler) |
 | Statistical_modeling_python | statsmodels, statistical tests | [View](./Statistical_modeling_python) |
 | XgBoost_Algorithm | XGBoost, gradient boosting | [View](./XgBoost_Algorithm) |
+| Course Lab R41-T046 (Taiwan Credit Default Smoke Run) | gradient boosting, CPU smoke pipeline, unittest | [View](./course-labs/r41-t046) |
 | File of SQL Commands | SQL basics, queries | [View](./File%20of%20SQL%20Commands) |
 | NLTK Documentation | NLP basics, NLTK | [View](./NLTK%20Documentation) |
 | PyScript Tutorial | PyScript, Python in browser | [View](./PyScript%20Tutorial) |

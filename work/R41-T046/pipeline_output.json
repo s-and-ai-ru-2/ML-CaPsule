@@ -1,0 +1,295 @@
+{
+  "task": "R41-T046",
+  "project_section": "Taiwan credit default - gradient boosting",
+  "data_origin": "synthetic_smoke_fixture_not_real_taiwan_credit_dataset",
+  "claim_scope": "pipeline_interface_verification_only_not_real_world_performance",
+  "runtime": {
+    "python_version": "3.14.7",
+    "device": "cpu",
+    "offline": true,
+    "external_dependencies": "none (Python standard library only)"
+  },
+  "bounds": {
+    "max_samples": 32,
+    "actual_samples": 8,
+    "max_update_steps": 20,
+    "seed": 42,
+    "n_steps_requested": 5,
+    "recorded_step_count": 5,
+    "learning_rate": 0.5
+  },
+  "model": {
+    "model_kind": "gradient_boosting_stumps",
+    "is_constant_naive_baseline": false,
+    "loss_history": [
+      0.540306,
+      0.432489,
+      0.354259,
+      0.296025,
+      0.251669
+    ],
+    "splits": {
+      "train": {
+        "record_ids": [
+          "rec-00",
+          "rec-01",
+          "rec-04",
+          "rec-05"
+        ],
+        "group_ids": [
+          "grp-0",
+          "grp-1",
+          "grp-0",
+          "grp-1"
+        ],
+        "labels": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "predictions": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "probabilities": [
+          [
+            0.777502,
+            0.222498
+          ],
+          [
+            0.777502,
+            0.222498
+          ],
+          [
+            0.222498,
+            0.777502
+          ],
+          [
+            0.222498,
+            0.777502
+          ]
+        ],
+        "prediction_shape": [
+          4
+        ],
+        "probability_shape": [
+          4,
+          2
+        ],
+        "log_loss": 0.251669,
+        "accuracy": 1.0
+      },
+      "validation": {
+        "record_ids": [
+          "rec-02",
+          "rec-06"
+        ],
+        "group_ids": [
+          "grp-2",
+          "grp-2"
+        ],
+        "labels": [
+          0,
+          1
+        ],
+        "predictions": [
+          0,
+          1
+        ],
+        "probabilities": [
+          [
+            0.777502,
+            0.222498
+          ],
+          [
+            0.222498,
+            0.777502
+          ]
+        ],
+        "prediction_shape": [
+          2
+        ],
+        "probability_shape": [
+          2,
+          2
+        ],
+        "log_loss": 0.251669,
+        "accuracy": 1.0
+      },
+      "test": {
+        "record_ids": [
+          "rec-03",
+          "rec-07"
+        ],
+        "group_ids": [
+          "grp-3",
+          "grp-3"
+        ],
+        "labels": [
+          0,
+          1
+        ],
+        "predictions": [
+          1,
+          1
+        ],
+        "probabilities": [
+          [
+            0.222498,
+            0.777502
+          ],
+          [
+            0.222498,
+            0.777502
+          ]
+        ],
+        "prediction_shape": [
+          2
+        ],
+        "probability_shape": [
+          2,
+          2
+        ],
+        "log_loss": 0.877254,
+        "accuracy": 0.5
+      }
+    }
+  },
+  "naive_baseline": {
+    "model_kind": "constant_naive_prior_baseline",
+    "is_constant_naive_baseline": true,
+    "recorded_step_count": 1,
+    "splits": {
+      "train": {
+        "record_ids": [
+          "rec-00",
+          "rec-01",
+          "rec-04",
+          "rec-05"
+        ],
+        "group_ids": [
+          "grp-0",
+          "grp-1",
+          "grp-0",
+          "grp-1"
+        ],
+        "labels": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "predictions": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "probabilities": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "prediction_shape": [
+          4
+        ],
+        "probability_shape": [
+          4,
+          2
+        ],
+        "log_loss": 0.693147,
+        "accuracy": 0.5
+      },
+      "validation": {
+        "record_ids": [
+          "rec-02",
+          "rec-06"
+        ],
+        "group_ids": [
+          "grp-2",
+          "grp-2"
+        ],
+        "labels": [
+          0,
+          1
+        ],
+        "predictions": [
+          1,
+          1
+        ],
+        "probabilities": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "prediction_shape": [
+          2
+        ],
+        "probability_shape": [
+          2,
+          2
+        ],
+        "log_loss": 0.693147,
+        "accuracy": 0.5
+      },
+      "test": {
+        "record_ids": [
+          "rec-03",
+          "rec-07"
+        ],
+        "group_ids": [
+          "grp-3",
+          "grp-3"
+        ],
+        "labels": [
+          0,
+          1
+        ],
+        "predictions": [
+          1,
+          1
+        ],
+        "probabilities": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "prediction_shape": [
+          2
+        ],
+        "probability_shape": [
+          2,
+          2
+        ],
+        "log_loss": 0.693147,
+        "accuracy": 0.5
+      }
+    }
+  }
+}

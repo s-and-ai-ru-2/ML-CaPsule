@@ -1,0 +1,12 @@
+test_constant_naive_baseline_is_explicitly_labelled (test_pipeline.TestR41T046SmokePipeline.test_constant_naive_baseline_is_explicitly_labelled) ... ok
+test_fixed_stratified_split_separation (test_pipeline.TestR41T046SmokePipeline.test_fixed_stratified_split_separation) ... ok
+test_literal_synthetic_fixture_schema_and_values (test_pipeline.TestR41T046SmokePipeline.test_literal_synthetic_fixture_schema_and_values) ... ok
+test_rejects_excessive_samples_and_steps (test_pipeline.TestR41T046SmokePipeline.test_rejects_excessive_samples_and_steps) ... ok
+test_rejects_group_leakage_and_bad_schema (test_pipeline.TestR41T046SmokePipeline.test_rejects_group_leakage_and_bad_schema) ... ok
+test_smoke_run_outputs_shapes_step_count_and_determinism (test_pipeline.TestR41T046SmokePipeline.test_smoke_run_outputs_shapes_step_count_and_determinism) ... ok
+test_unfitted_model_predict_raises (test_pipeline.TestR41T046SmokePipeline.test_unfitted_model_predict_raises) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
