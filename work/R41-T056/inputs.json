@@ -1,0 +1,87 @@
+{
+  "task_id": "R41-T056",
+  "project_section": "Car evaluation - decision tree",
+  "is_synthetic": true,
+  "data_notice": "SYNTHETIC PIPELINE VERIFICATION FIXTURE ONLY. Not observations from the real UCI Car Evaluation dataset; do not use for real-world or clinical performance claims.",
+  "schema": [
+    "record_id",
+    "group_id",
+    "x1",
+    "x2",
+    "label"
+  ],
+  "fixed_stratified_split": {
+    "train": [
+      "car_01",
+      "car_03",
+      "car_06",
+      "car_08"
+    ],
+    "validation": [
+      "car_02",
+      "car_07"
+    ],
+    "test": [
+      "car_04",
+      "car_05"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "car_01",
+      "group_id": "grp_train_0",
+      "x1": 0,
+      "x2": 1,
+      "label": 0
+    },
+    {
+      "record_id": "car_02",
+      "group_id": "grp_val_0",
+      "x1": 1,
+      "x2": 1,
+      "label": 0
+    },
+    {
+      "record_id": "car_03",
+      "group_id": "grp_train_0",
+      "x1": 2,
+      "x2": 1,
+      "label": 0
+    },
+    {
+      "record_id": "car_04",
+      "group_id": "grp_test_0",
+      "x1": 3,
+      "x2": 1,
+      "label": 0
+    },
+    {
+      "record_id": "car_05",
+      "group_id": "grp_test_1",
+      "x1": 4,
+      "x2": 1,
+      "label": 1
+    },
+    {
+      "record_id": "car_06",
+      "group_id": "grp_train_1",
+      "x1": 5,
+      "x2": 1,
+      "label": 1
+    },
+    {
+      "record_id": "car_07",
+      "group_id": "grp_val_1",
+      "x1": 6,
+      "x2": 1,
+      "label": 1
+    },
+    {
+      "record_id": "car_08",
+      "group_id": "grp_train_1",
+      "x1": 7,
+      "x2": 1,
+      "label": 1
+    }
+  ]
+}
