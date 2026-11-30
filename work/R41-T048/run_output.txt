@@ -1,0 +1,11 @@
+test_clean_predictions_produce_zero_error_rows (test_pipeline.TestR41T048ErrorAnalysis.test_clean_predictions_produce_zero_error_rows) ... ok
+test_explicit_train_validation_test_split_isolation (test_pipeline.TestR41T048ErrorAnalysis.test_explicit_train_validation_test_split_isolation) ... ok
+test_injected_wrong_prediction_appears_and_correct_excluded (test_pipeline.TestR41T048ErrorAnalysis.test_injected_wrong_prediction_appears_and_correct_excluded) ... ok
+test_literal_deterministic_formula_fixture (test_pipeline.TestR41T048ErrorAnalysis.test_literal_deterministic_formula_fixture) ... ok
+test_multiple_error_categories_and_aggregate_consistency (test_pipeline.TestR41T048ErrorAnalysis.test_multiple_error_categories_and_aggregate_consistency) ... ok
+test_rejects_bad_schema_unknown_injection_id_and_unfitted_model (test_pipeline.TestR41T048ErrorAnalysis.test_rejects_bad_schema_unknown_injection_id_and_unfitted_model) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

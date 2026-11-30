@@ -70,6 +70,7 @@
 | Housing_Prediction | Linear Regression, scikit-learn | [View](./Housing_Prediction) |
 | Medical Charges for Smokers and Non-smoker | regression, pandas | [View](./Medical%20Charges%20for%20Smokers%20and%20Non-smoker) |
 | Medical Insurance Cost Prediction | regression, scikit-learn | [View](./Medical%20Insurance%20Cost%20Prediction) |
+| Course Lab R41-T048 (Medical Insurance Costs Error Analysis) | regression, error analysis, unittest | [View](./course-labs/r41-t048) |
 | GDP Prediction | regression, time series basics | [View](./GDP%20Prediction) |
 | Startup_Profit_Prediction | Multiple Linear Regression | [View](./Startup_Profit_Prediction) |
 | Rating_Prediction | regression, pandas | [View](./Rating_Prediction) |
