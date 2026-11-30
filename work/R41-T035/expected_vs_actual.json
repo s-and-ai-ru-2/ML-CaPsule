@@ -1,0 +1,137 @@
+{
+  "task_id": "R41-T035",
+  "data_origin": "synthetic",
+  "fixture_label": "deterministic_formula_fixture",
+  "pipeline_verification_only": true,
+  "expected": {
+    "train_x1_mean": 1.5,
+    "train_x1_std": 1.118033988749895,
+    "validation_scaled_x1": 2.23606797749979,
+    "dtype": "float64",
+    "feature_order": [
+      "x1",
+      "x2"
+    ],
+    "contamination_rejected": true
+  },
+  "actual": {
+    "task_id": "R41-T035",
+    "fixture_label": "deterministic_formula_fixture",
+    "data_origin": "synthetic",
+    "pipeline_verification_only": true,
+    "fit_scope": "train_only",
+    "feature_order": [
+      "x1",
+      "x2"
+    ],
+    "dtype": "float64",
+    "fitted_parameters": {
+      "train_record_ids": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ],
+      "impute_means": {
+        "x1": 1.5,
+        "x2": 1.0
+      },
+      "scale_means": {
+        "x1": 1.5,
+        "x2": 1.0
+      },
+      "scale_stds": {
+        "x1": 1.118033988749895,
+        "x2": 1.0
+      }
+    },
+    "transformed_splits": {
+      "train": {
+        "record_ids": [
+          "r1",
+          "r2",
+          "r3",
+          "r4"
+        ],
+        "shape": [
+          4,
+          2
+        ],
+        "dtype": "float64",
+        "feature_order": [
+          "x1",
+          "x2"
+        ],
+        "values": [
+          [
+            -1.3416407864998738,
+            0.0
+          ],
+          [
+            -0.4472135954999579,
+            0.0
+          ],
+          [
+            0.4472135954999579,
+            0.0
+          ],
+          [
+            1.3416407864998738,
+            0.0
+          ]
+        ]
+      },
+      "validation": {
+        "record_ids": [
+          "r5"
+        ],
+        "shape": [
+          1,
+          2
+        ],
+        "dtype": "float64",
+        "feature_order": [
+          "x1",
+          "x2"
+        ],
+        "values": [
+          [
+            2.23606797749979,
+            0.0
+          ]
+        ],
+        "predictions": [
+          9.0
+        ],
+        "mae": 0.0
+      },
+      "test": {
+        "record_ids": [
+          "r6"
+        ],
+        "shape": [
+          1,
+          2
+        ],
+        "dtype": "float64",
+        "feature_order": [
+          "x1",
+          "x2"
+        ],
+        "values": [
+          [
+            3.1304951684997055,
+            0.0
+          ]
+        ],
+        "predictions": [
+          11.0
+        ],
+        "mae": 0.0
+      }
+    },
+    "contamination_rejected": true,
+    "contamination_reason": "Contamination rejected: held-out records ['r5', 'r6'] passed to fit()",
+    "disclaimer": "Synthetic deterministic formula fixture results are for pipeline verification only, not evidence of World Happiness Report real-world or clinical performance."
+  }
+}
