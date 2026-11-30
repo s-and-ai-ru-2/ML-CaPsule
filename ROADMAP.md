@@ -38,6 +38,7 @@
 | EDA-and-Perform-Modelling-on-Ionosphere-Dataset-main | EDA, basic modelling | [View](./EDA-and-Perform-Modelling-on-Ionosphere-Dataset-main) |
 | Various Plots using Matplot, Seaborn, Pandas | matplotlib, seaborn, pandas | [View](./Various%20Plots%20using%20Matplot%2CSeaborn%2CPandas) |
 | Feature Scaling Techniques | StandardScaler, MinMaxScaler | [View](./Feature%20Scaling%20Techniques) |
+| Course Lab R41-T045: Iris k-NN (Preprocessing Contract) | training-only scaling, anti-contamination, NumPy verification | [View](./course-labs/r41-t045) |
 | Feature-Engineering | feature creation, encoding | [View](./Feature-Engineering) |
 | Different_types_of_scaling_Method | scaling methods comparison | [View](./Different_types_of_scaling_Method) |
 | Different types of feature selection techniques | feature selection, scikit-learn | [View](./Different%20types%20of%20feature%20selection%20techniques) |

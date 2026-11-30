@@ -1,0 +1,26 @@
+{
+  "fixture_name": "iris_knn_preprocessing_contract_fixture",
+  "fixture_label": "synthetic_stratified_preprocessing_fixture",
+  "is_synthetic": true,
+  "pipeline_verification_only": true,
+  "disclaimer": "Synthetic eight-row preprocessing contract fixture for pipeline verification only; these are not observations from the UCI Iris dataset and are not evidence of real-world accuracy.",
+  "schema": ["record_id", "group_id", "x1", "x2", "label"],
+  "feature_order": ["x1", "x2"],
+  "allowed_labels": [0, 1],
+  "missing_value_policy": "reject",
+  "splits": {
+    "train": ["r1", "r3", "r5", "r7"],
+    "validation": ["r2", "r6"],
+    "test": ["r4", "r8"]
+  },
+  "records": [
+    {"record_id": "r1", "group_id": "g1", "x1": 0, "x2": 1, "label": 0},
+    {"record_id": "r2", "group_id": "g2", "x1": 1, "x2": 1, "label": 0},
+    {"record_id": "r3", "group_id": "g3", "x1": 2, "x2": 1, "label": 0},
+    {"record_id": "r4", "group_id": "g4", "x1": 3, "x2": 1, "label": 0},
+    {"record_id": "r5", "group_id": "g5", "x1": 4, "x2": 1, "label": 1},
+    {"record_id": "r6", "group_id": "g6", "x1": 5, "x2": 1, "label": 1},
+    {"record_id": "r7", "group_id": "g7", "x1": 6, "x2": 1, "label": 1},
+    {"record_id": "r8", "group_id": "g8", "x1": 7, "x2": 1, "label": 1}
+  ]
+}
