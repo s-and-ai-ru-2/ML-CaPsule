@@ -1,0 +1,7 @@
+{
+  "unittest_command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -m unittest discover -s course-labs/r41-t058 -p test_*.py -v",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "test_deliberate_expected_change_fails (test_pipeline.TestR41T058RFMErrorAnalysis.test_deliberate_expected_change_fails) ... ok\ntest_failure_cases_validation_and_leakage (test_pipeline.TestR41T058RFMErrorAnalysis.test_failure_cases_validation_and_leakage) ... ok\ntest_injected_wrong_prediction_appears_and_correct_excluded (test_pipeline.TestR41T058RFMErrorAnalysis.test_injected_wrong_prediction_appears_and_correct_excluded) ... ok\ntest_literal_fixture_and_nearest_centroid_assignments (test_pipeline.TestR41T058RFMErrorAnalysis.test_literal_fixture_and_nearest_centroid_assignments) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.000s\n\nOK\n",
+  "deliberate_mismatch_exited_nonzero": true
+}
