@@ -82,6 +82,7 @@
 | LanguageDetection | NLP, langdetect | [View](./LanguageDetection) |
 | Spelling Corrector | NLP, TextBlob | [View](./Spelling%20Corrector) |
 | Meteorite Landing Data Analysis | EDA, pandas, matplotlib | [View](./Meteorite%20Landing%20Data%20Analysis) |
+| Course Lab R41-T050 (Indian Rainfall Saved Pipeline Interface) | time series, JSON serialization, unittest | [View](./course-labs/r41-t050) |
 | Gender Pay Gap Analysis | EDA, statistics, pandas | [View](./Gender%20Pay%20Gap%20Analysis) |
 | Road accident Analysis using Power BI | Power BI, data analysis | [View](./Road%20accident%20Analysis%20using%20Power%20BI) |
 | Rock Paper Scissors Python Game | Python basics, OpenCV | [View](./Rock%20Paper%20Scissors%20Python%20Game) |

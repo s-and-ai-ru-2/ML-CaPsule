@@ -1,0 +1,20 @@
+test_literal_synthetic_fixture_and_chronological_splits (test_pipeline.TestR41T050SavedPipeline.test_literal_synthetic_fixture_and_chronological_splits) ... ok
+test_rejects_invalid_inference_inputs_and_shuffled_splits (test_pipeline.TestR41T050SavedPipeline.test_rejects_invalid_inference_inputs_and_shuffled_splits) ... ok
+test_rejects_schema_version_and_artifact_contract_mismatches (test_pipeline.TestR41T050SavedPipeline.test_rejects_schema_version_and_artifact_contract_mismatches) ... ok
+test_rejects_untrusted_pickle_and_bad_artifact_extensions (test_pipeline.TestR41T050SavedPipeline.test_rejects_untrusted_pickle_and_bad_artifact_extensions) ... ok
+test_save_reload_json_equivalence_without_training_data (test_pipeline.TestR41T050SavedPipeline.test_save_reload_json_equivalence_without_training_data) ... FAIL
+
+======================================================================
+FAIL: test_save_reload_json_equivalence_without_training_data (test_pipeline.TestR41T050SavedPipeline.test_save_reload_json_equivalence_without_training_data)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/khyati/.gemini/antigravity/scratch/ML-CaPsule/course-labs/r41-t050/test_pipeline.py", line 42, in test_save_reload_json_equivalence_without_training_data
+    self.assertEqual(result["max_before_after_diff"], 999.0)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0.0 != 999.0
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+FAILED (failures=1)
+EXIT_CODE=1

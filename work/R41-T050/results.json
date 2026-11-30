@@ -1,0 +1,68 @@
+{
+  "task": "R41-T050",
+  "student": "Khyati Chandrakar (2601010186)",
+  "project_section": "Indian rainfall - EDA",
+  "data_origin": "deterministic_synthetic_fixture_not_real_indian_rainfall_data",
+  "claim_scope": "pipeline_interface_verification_only_not_real_world_or_clinical_performance",
+  "tool_versions": {
+    "python": "3.14.7",
+    "unittest": "Python 3.14.7 stdlib",
+    "git": "2.54.0 (Apple Git-157)",
+    "os": "Darwin 27.2.0 arm64",
+    "external_packages_required": "none (stdlib only)"
+  },
+  "inputs": {
+    "fixture_path": "course-labs/r41-t050/fixture.csv",
+    "schema": ["record_id", "timestamp", "value", "data_origin"],
+    "row_count": 10,
+    "record_ids": ["d1", "d2", "d3", "d4", "d5", "d6", "d7", "d8", "d9", "d10"],
+    "values": [10, 12, 11, 13, 15, 14, 16, 18, 17, 19],
+    "split_design": {
+      "train": ["d1", "d2", "d3", "d4", "d5", "d6"],
+      "validation": ["d7", "d8"],
+      "test": ["d9", "d10"],
+      "shuffled": false
+    },
+    "artifact_format": "json",
+    "schema_version": "1.0.0",
+    "seed": 42
+  },
+  "expected_vs_actual": [
+    {
+      "check": "test_count",
+      "expected": 5,
+      "actual": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "before_after_reload_max_diff",
+      "expected": "<= 1e-12",
+      "actual": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "requires_training_data_or_credentials_at_inference",
+      "expected": false,
+      "actual": false,
+      "status": "PASS"
+    },
+    {
+      "check": "untrusted_pickle_rejected",
+      "expected": "UnsafeSerializationError",
+      "actual": "UnsafeSerializationError",
+      "status": "PASS"
+    },
+    {
+      "check": "schema_version_and_input_mismatches_rejected",
+      "expected": ["SchemaVersionError", "ArtifactSchemaError", "InputSchemaError", "SplitOrderError"],
+      "actual": ["SchemaVersionError", "ArtifactSchemaError", "InputSchemaError", "SplitOrderError"],
+      "status": "PASS"
+    },
+    {
+      "check": "deliberate_failure_exit_code",
+      "expected": "non-zero (1)",
+      "actual": 1,
+      "status": "PASS"
+    }
+  ]
+}

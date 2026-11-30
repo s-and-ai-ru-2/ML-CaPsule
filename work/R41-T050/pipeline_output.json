@@ -1,0 +1,98 @@
+{
+  "task": "R41-T050",
+  "project_section": "Indian rainfall - EDA",
+  "data_origin": "deterministic_synthetic_fixture_not_real_indian_rainfall_data",
+  "claim_scope": "pipeline_interface_verification_only_not_real_world_or_clinical_performance",
+  "runtime": {
+    "python_version": "3.14.7",
+    "device": "cpu",
+    "offline": true,
+    "seed": 42,
+    "external_dependencies": "none (Python standard library only)"
+  },
+  "artifact": {
+    "format": "json",
+    "schema_version": "1.0.0",
+    "path": "/var/folders/r6/8zzq5njs5pqfprf_2sh16mv00000gn/T/tmp1bl4smn7/saved_pipeline.json",
+    "requires_training_data_at_inference": false,
+    "requires_credentials_at_inference": false,
+    "pickle_forbidden": true
+  },
+  "splits": {
+    "train_ids": [
+      "d1",
+      "d2",
+      "d3",
+      "d4",
+      "d5",
+      "d6"
+    ],
+    "validation_ids": [
+      "d7",
+      "d8"
+    ],
+    "test_ids": [
+      "d9",
+      "d10"
+    ]
+  },
+  "before_save": {
+    "validation": [
+      {
+        "record_id": "d7",
+        "timestamp": "2026-01-07",
+        "predicted_value": 15.6
+      },
+      {
+        "record_id": "d8",
+        "timestamp": "2026-01-08",
+        "predicted_value": 16.485714
+      }
+    ],
+    "test": [
+      {
+        "record_id": "d9",
+        "timestamp": "2026-01-09",
+        "predicted_value": 17.371429
+      },
+      {
+        "record_id": "d10",
+        "timestamp": "2026-01-10",
+        "predicted_value": 18.257143
+      }
+    ],
+    "validation_mae": 0.957143,
+    "test_mae": 0.557143
+  },
+  "after_reload": {
+    "validation": [
+      {
+        "record_id": "d7",
+        "timestamp": "2026-01-07",
+        "predicted_value": 15.6
+      },
+      {
+        "record_id": "d8",
+        "timestamp": "2026-01-08",
+        "predicted_value": 16.485714
+      }
+    ],
+    "test": [
+      {
+        "record_id": "d9",
+        "timestamp": "2026-01-09",
+        "predicted_value": 17.371429
+      },
+      {
+        "record_id": "d10",
+        "timestamp": "2026-01-10",
+        "predicted_value": 18.257143
+      }
+    ],
+    "validation_mae": 0.957143,
+    "test_mae": 0.557143
+  },
+  "max_before_after_diff": 0.0,
+  "tolerance": 1e-12,
+  "within_tolerance": true
+}
