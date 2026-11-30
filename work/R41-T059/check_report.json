@@ -1,0 +1,7 @@
+{
+  "unittest_command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -m unittest discover -s course-labs/r41-t059 -p test_*.py -v",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "test_deliberate_expected_change_fails (test_pipeline.TestR41T059Robustness.test_deliberate_expected_change_fails) ... ok\ntest_literal_fixture_and_chronological_splits (test_pipeline.TestR41T059Robustness.test_literal_fixture_and_chronological_splits) ... ok\ntest_unsupported_inputs_are_rejected (test_pipeline.TestR41T059Robustness.test_unsupported_inputs_are_rejected) ... ok\ntest_valid_record_order_change_preserves_result_after_id_alignment (test_pipeline.TestR41T059Robustness.test_valid_record_order_change_preserves_result_after_id_alignment) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.000s\n\nOK\n",
+  "deliberate_mismatch_exited_nonzero": true
+}
