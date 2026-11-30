@@ -1,0 +1,172 @@
+{
+  "task_id": "R41-T034",
+  "data_origin": "synthetic",
+  "fixture_label": "deterministic_formula_fixture",
+  "pipeline_verification_only": true,
+  "expected": {
+    "anchor_mae": 0.6666666666666666,
+    "anchor_mae_exact": "2/3",
+    "single_sample_r2_status": "undefined_zero_variance",
+    "zero_denominator_raise_verified": true
+  },
+  "actual": {
+    "task_id": "R41-T034",
+    "fixture_label": "deterministic_formula_fixture",
+    "data_origin": "synthetic",
+    "pipeline_verification_only": true,
+    "metric_anchor_verification": {
+      "n": 3,
+      "mae": 0.6666666666666666,
+      "mae_crosscheck": 0.6666666666666666,
+      "mae_exact_fraction": "2/3",
+      "mse": 0.6666666666666666,
+      "mse_crosscheck": 0.6666666666666666,
+      "rmse": 0.816496580927726,
+      "rmse_crosscheck": 0.816496580927726,
+      "r2": 0.0,
+      "r2_status": "ok",
+      "mape": 0.27777777777777773,
+      "mape_status": "ok",
+      "crosscheck_passed": true
+    },
+    "train_only_ols_weights": [
+      2.0,
+      1.0
+    ],
+    "training_mean_baseline": 4.0,
+    "split_evaluations": {
+      "train": {
+        "record_ids": [
+          "r1",
+          "r2",
+          "r3",
+          "r4"
+        ],
+        "ols_metrics": {
+          "n": 4,
+          "mae": 0.0,
+          "mae_crosscheck": 0.0,
+          "mae_exact_fraction": "0",
+          "mse": 0.0,
+          "mse_crosscheck": 0.0,
+          "rmse": 0.0,
+          "rmse_crosscheck": 0.0,
+          "r2": 1.0,
+          "r2_status": "ok",
+          "mape": 0.0,
+          "mape_status": "ok",
+          "crosscheck_passed": true
+        },
+        "training_mean_baseline_metrics": {
+          "n": 4,
+          "mae": 2.0,
+          "mae_crosscheck": 2.0,
+          "mae_exact_fraction": "2",
+          "mse": 5.0,
+          "mse_crosscheck": 5.0,
+          "rmse": 2.23606797749979,
+          "rmse_crosscheck": 2.23606797749979,
+          "r2": 0.0,
+          "r2_status": "ok",
+          "mape": 0.9904761904761905,
+          "mape_status": "ok",
+          "crosscheck_passed": true
+        }
+      },
+      "validation": {
+        "record_ids": [
+          "r5"
+        ],
+        "ols_metrics": {
+          "n": 1,
+          "mae": 0.0,
+          "mae_crosscheck": 0.0,
+          "mae_exact_fraction": "0",
+          "mse": 0.0,
+          "mse_crosscheck": 0.0,
+          "rmse": 0.0,
+          "rmse_crosscheck": 0.0,
+          "r2": null,
+          "r2_status": "undefined_zero_variance",
+          "mape": 0.0,
+          "mape_status": "ok",
+          "crosscheck_passed": true
+        },
+        "training_mean_baseline_metrics": {
+          "n": 1,
+          "mae": 5.0,
+          "mae_crosscheck": 5.0,
+          "mae_exact_fraction": "5",
+          "mse": 25.0,
+          "mse_crosscheck": 25.0,
+          "rmse": 5.0,
+          "rmse_crosscheck": 5.0,
+          "r2": null,
+          "r2_status": "undefined_zero_variance",
+          "mape": 0.5555555555555556,
+          "mape_status": "ok",
+          "crosscheck_passed": true
+        }
+      },
+      "test": {
+        "record_ids": [
+          "r6"
+        ],
+        "ols_metrics": {
+          "n": 1,
+          "mae": 0.0,
+          "mae_crosscheck": 0.0,
+          "mae_exact_fraction": "0",
+          "mse": 0.0,
+          "mse_crosscheck": 0.0,
+          "rmse": 0.0,
+          "rmse_crosscheck": 0.0,
+          "r2": null,
+          "r2_status": "undefined_zero_variance",
+          "mape": 0.0,
+          "mape_status": "ok",
+          "crosscheck_passed": true
+        },
+        "training_mean_baseline_metrics": {
+          "n": 1,
+          "mae": 7.0,
+          "mae_crosscheck": 7.0,
+          "mae_exact_fraction": "7",
+          "mse": 49.0,
+          "mse_crosscheck": 49.0,
+          "rmse": 7.0,
+          "rmse_crosscheck": 7.0,
+          "r2": null,
+          "r2_status": "undefined_zero_variance",
+          "mape": 0.6363636363636364,
+          "mape_status": "ok",
+          "crosscheck_passed": true
+        }
+      }
+    },
+    "micro_vs_macro_averaging": {
+      "averaging_definitions": {
+        "micro_mae": "Total absolute error summed across all groups divided by total sample count.",
+        "macro_mae": "Unweighted arithmetic mean of per-group MAE values."
+      },
+      "per_group": {
+        "train_baseline": {
+          "n": 4.0,
+          "mae": 2.0
+        },
+        "validation_baseline": {
+          "n": 1.0,
+          "mae": 5.0
+        },
+        "test_baseline": {
+          "n": 1.0,
+          "mae": 7.0
+        }
+      },
+      "micro_mae": 3.3333333333333335,
+      "macro_mae": 4.666666666666667
+    },
+    "disclaimer": "Synthetic deterministic formula fixture results are for pipeline verification only, not evidence of WHO Life Expectancy real-world or clinical performance."
+  },
+  "zero_denominator_raised": true
+}

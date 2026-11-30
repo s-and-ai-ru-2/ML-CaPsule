@@ -1,0 +1,21 @@
+$ python3 -m unittest discover -s course-labs/r41-t034 -p "test_*.py" -v
+test_concrete_mae_anchor_truth_123_prediction_132_equals_two_thirds (test_pipeline.RegressionMetricContractTests.test_concrete_mae_anchor_truth_123_prediction_132_equals_two_thirds) ... ok
+test_deliberate_expected_result_change_fails_nonzero (test_pipeline.RegressionMetricContractTests.test_deliberate_expected_result_change_fails_nonzero) ... ok
+test_deterministic_formula_fixture_evaluation_and_single_sample_r2 (test_pipeline.RegressionMetricContractTests.test_deterministic_formula_fixture_evaluation_and_single_sample_r2) ... ok
+test_explicit_zero_denominator_behaviors (test_pipeline.RegressionMetricContractTests.test_explicit_zero_denominator_behaviors) ... ok
+test_fixture_labeled_synthetic_and_deterministic_formula (test_pipeline.RegressionMetricContractTests.test_fixture_labeled_synthetic_and_deterministic_formula) ... ok
+test_micro_vs_macro_averaging_definitions (test_pipeline.RegressionMetricContractTests.test_micro_vs_macro_averaging_definitions) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.037s
+
+OK
+EXIT=0
+
+$ python3 course-labs/r41-t034/run_checks.py --evidence-dir work/R41-T034
+CHECKS PASSED: {"status": "passed", "anchor_mae": 0.6666666666666666, "anchor_mae_exact": "2/3", "crosscheck_passed": true, "zero_denominator_raised": true}
+EXIT=0
+
+$ python3 course-labs/r41-t034/run_checks.py --simulate-expected-mismatch
+CHECK FAILED (AssertionError): Metric anchor MAE mismatch: expected 0.5, got 0.6666666666666666
+EXIT=1
