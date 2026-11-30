@@ -1,0 +1,105 @@
+{
+  "task_id": "R41-T035",
+  "data_origin": "synthetic",
+  "fixture_label": "deterministic_formula_fixture",
+  "pipeline_verification_only": true,
+  "literal_fixture": {
+    "fixture_name": "r41_t035_deterministic_formula_fixture",
+    "fixture_label": "deterministic_formula_fixture",
+    "task_id": "R41-T035",
+    "target_section": "World happiness report - EDA + regression",
+    "contract_type": "preprocessing_contract",
+    "data_origin": "synthetic",
+    "is_synthetic": true,
+    "pipeline_verification_only": true,
+    "real_dataset_substitute": false,
+    "formula": "target = 2 * x1 + 1",
+    "disclaimer": "Deterministic formula fixture (explicitly synthetic) for train-only missing-value imputation and scaling contract verification only. Not a substitute for the World Happiness Report dataset and not evidence of real-world or clinical performance.",
+    "schema": {
+      "required_fields": [
+        "record_id",
+        "x1",
+        "x2",
+        "target"
+      ],
+      "feature_order": [
+        "x1",
+        "x2"
+      ],
+      "numeric_dtype": "float64"
+    },
+    "splits": {
+      "train": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ],
+      "validation": [
+        "r5"
+      ],
+      "test": [
+        "r6"
+      ]
+    },
+    "records": [
+      {
+        "record_id": "r1",
+        "x1": 0.0,
+        "x2": 1.0,
+        "target": 1.0,
+        "split": "train"
+      },
+      {
+        "record_id": "r2",
+        "x1": 1.0,
+        "x2": 1.0,
+        "target": 3.0,
+        "split": "train"
+      },
+      {
+        "record_id": "r3",
+        "x1": 2.0,
+        "x2": 1.0,
+        "target": 5.0,
+        "split": "train"
+      },
+      {
+        "record_id": "r4",
+        "x1": 3.0,
+        "x2": 1.0,
+        "target": 7.0,
+        "split": "train"
+      },
+      {
+        "record_id": "r5",
+        "x1": 4.0,
+        "x2": 1.0,
+        "target": 9.0,
+        "split": "validation"
+      },
+      {
+        "record_id": "r6",
+        "x1": 5.0,
+        "x2": 1.0,
+        "target": 11.0,
+        "split": "test"
+      }
+    ],
+    "deliberate_contamination_fixture": {
+      "description": "Attempts to fit preprocessing parameters using validation/test records (r5, r6) alongside train records.",
+      "fit_record_ids": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6"
+      ],
+      "held_out_record_ids": [
+        "r5",
+        "r6"
+      ]
+    }
+  }
+}
