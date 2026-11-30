@@ -1,0 +1,7 @@
+{
+  "unittest_command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -m unittest discover -s course-labs/r41-t056 -p test_*.py -v",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "test_deliberate_expected_change_fails (test_pipeline.TestR41T056ClassificationSmoke.test_deliberate_expected_change_fails) ... ok\ntest_failure_cases_schema_non_finite_and_bounds (test_pipeline.TestR41T056ClassificationSmoke.test_failure_cases_schema_non_finite_and_bounds) ... ok\ntest_literal_fixture_values_and_stratified_splits (test_pipeline.TestR41T056ClassificationSmoke.test_literal_fixture_values_and_stratified_splits) ... ok\ntest_naive_constant_baseline_is_explicitly_labelled (test_pipeline.TestR41T056ClassificationSmoke.test_naive_constant_baseline_is_explicitly_labelled) ... ok\ntest_smoke_pipeline_finite_bounded_and_reproducible (test_pipeline.TestR41T056ClassificationSmoke.test_smoke_pipeline_finite_bounded_and_reproducible) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nOK\n",
+  "deliberate_mismatch_exited_nonzero": true
+}

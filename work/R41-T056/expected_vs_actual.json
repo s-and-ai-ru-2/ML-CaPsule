@@ -1,0 +1,104 @@
+{
+  "task_id": "R41-T056",
+  "pipeline_verification_only": true,
+  "expected": {
+    "validation_labels": [
+      0,
+      1
+    ],
+    "test_labels": [
+      0,
+      1
+    ],
+    "prediction_shape": [
+      2
+    ],
+    "max_samples": 32,
+    "max_steps": 20
+  },
+  "actual": {
+    "task_id": "R41-T056",
+    "is_synthetic": true,
+    "pipeline_verification_only": true,
+    "seed": 42,
+    "sample_count": 8,
+    "max_samples": 32,
+    "max_epochs": 1,
+    "max_steps": 20,
+    "model": {
+      "label": "decision_stump_cpu_smoke",
+      "feature_name": "x1",
+      "threshold": 3.5,
+      "step_count": 3,
+      "train_gini_loss": 0.0,
+      "train_log_loss": 1.000000500029089e-06
+    },
+    "naive_baseline": {
+      "label": "constant_naive_majority_baseline",
+      "is_naive_constant_baseline": true,
+      "step_count": 1,
+      "constant_prediction": 0,
+      "test_predictions": [
+        0,
+        0
+      ]
+    },
+    "splits": {
+      "train": [
+        "car_01",
+        "car_03",
+        "car_06",
+        "car_08"
+      ],
+      "validation": [
+        "car_02",
+        "car_07"
+      ],
+      "test": [
+        "car_04",
+        "car_05"
+      ]
+    },
+    "validation": {
+      "expected_labels": [
+        0,
+        1
+      ],
+      "predicted_labels": [
+        0,
+        1
+      ],
+      "predicted_probs": [
+        0.0,
+        1.0
+      ],
+      "prediction_shape": [
+        2
+      ],
+      "log_loss": 1.000000500029089e-06
+    },
+    "test": {
+      "expected_labels": [
+        0,
+        1
+      ],
+      "predicted_labels": [
+        0,
+        1
+      ],
+      "predicted_probs": [
+        0.0,
+        1.0
+      ],
+      "prediction_shape": [
+        2
+      ],
+      "log_loss": 1.000000500029089e-06
+    }
+  },
+  "checks": {
+    "unittest_returncode": 0,
+    "deliberate_mismatch_exited_nonzero": true,
+    "deliberate_mismatch_returncode": 1
+  }
+}
