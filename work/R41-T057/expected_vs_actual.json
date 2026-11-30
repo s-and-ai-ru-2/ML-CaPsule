@@ -1,0 +1,133 @@
+{
+  "task_id": "R41-T057",
+  "pipeline_verification_only": true,
+  "expected": {
+    "split_ids": {
+      "train": [
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5",
+        "d6"
+      ],
+      "validation": [
+        "d7",
+        "d8"
+      ],
+      "test": [
+        "d9",
+        "d10"
+      ]
+    },
+    "test_prediction_shape": [
+      2
+    ],
+    "reloaded_matches_original": true
+  },
+  "actual": {
+    "task_id": "R41-T057",
+    "is_synthetic": true,
+    "pipeline_verification_only": true,
+    "config": {
+      "seed": 42,
+      "schema_version": "1.0.0",
+      "feature_ordering": [
+        "time_index",
+        "lag_1"
+      ],
+      "split_ids": {
+        "train": [
+          "d1",
+          "d2",
+          "d3",
+          "d4",
+          "d5",
+          "d6"
+        ],
+        "validation": [
+          "d7",
+          "d8"
+        ],
+        "test": [
+          "d9",
+          "d10"
+        ]
+      },
+      "algorithm_settings": {
+        "model_type": "ols_trend_lag1",
+        "shuffle": false,
+        "fit_intercept": true,
+        "regularization_l2": 1e-06
+      }
+    },
+    "weights": [
+      1.5332772343,
+      -0.666611298,
+      16.5328228263
+    ],
+    "splits": {
+      "train": [
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5",
+        "d6"
+      ],
+      "validation": [
+        "d7",
+        "d8"
+      ],
+      "test": [
+        "d9",
+        "d10"
+      ]
+    },
+    "validation": {
+      "record_ids": [
+        "d7",
+        "d8"
+      ],
+      "actual_values": [
+        16.0,
+        18.0
+      ],
+      "predicted_values": [
+        16.39992806,
+        16.5999826983
+      ],
+      "prediction_shape": [
+        2
+      ],
+      "mae": 0.8999726809
+    },
+    "test": {
+      "record_ids": [
+        "d9",
+        "d10"
+      ],
+      "actual_values": [
+        17.0,
+        19.0
+      ],
+      "predicted_values": [
+        16.8000373366,
+        18.999925869
+      ],
+      "prediction_shape": [
+        2
+      ],
+      "mae": 0.1000183972
+    },
+    "environment_versions": {
+      "python_version": "3.14.7",
+      "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+    }
+  },
+  "checks": {
+    "unittest_returncode": 0,
+    "deliberate_mismatch_exited_nonzero": true,
+    "deliberate_mismatch_returncode": 1
+  }
+}
