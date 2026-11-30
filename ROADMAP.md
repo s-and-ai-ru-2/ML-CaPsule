@@ -80,6 +80,7 @@
 | Tweets Classification | NLP, scikit-learn | [View](./Tweets%20Classification) |
 | Email Classifier | NLP, classification | [View](./Email%20Classifier) |
 | LanguageDetection | NLP, langdetect | [View](./LanguageDetection) |
+| Course Lab R41-T043: Language Detection (Baseline Comparison) | majority-class baseline, char n-grams, synthetic verification | [View](./course-labs/r41-t043) |
 | Spelling Corrector | NLP, TextBlob | [View](./Spelling%20Corrector) |
 | Meteorite Landing Data Analysis | EDA, pandas, matplotlib | [View](./Meteorite%20Landing%20Data%20Analysis) |
 | Gender Pay Gap Analysis | EDA, statistics, pandas | [View](./Gender%20Pay%20Gap%20Analysis) |

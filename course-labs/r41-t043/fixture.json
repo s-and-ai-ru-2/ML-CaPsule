@@ -1,0 +1,21 @@
+{
+  "fixture_name": "language_detection_char_ngram_pipeline_fixture",
+  "fixture_label": "synthetic_text_pipeline_fixture",
+  "is_synthetic": true,
+  "pipeline_verification_only": true,
+  "disclaimer": "Fictional six-record text pipeline fixture for baseline comparison verification only; not real language-detection corpora and not evidence of real-world accuracy.",
+  "schema": ["record_id", "text", "label"],
+  "splits": {
+    "train": ["t1", "t2", "t3", "t5"],
+    "validation": ["t4"],
+    "test": ["t6"]
+  },
+  "records": [
+    {"record_id": "t1", "text": "red apple", "label": 1},
+    {"record_id": "t2", "text": "green apple", "label": 1},
+    {"record_id": "t3", "text": "blue sky", "label": 0},
+    {"record_id": "t4", "text": "dark sky", "label": 0},
+    {"record_id": "t5", "text": "red fruit", "label": 1},
+    {"record_id": "t6", "text": "blue cloud", "label": 0}
+  ]
+}
