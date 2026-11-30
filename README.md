@@ -416,6 +416,7 @@ Multidisciplinary field combining statistics, ML, computing, and domain expertis
 | Intelligent Network Intrusion Detection System | ML | Advanced | [View →](https://github.com/Niketkumardheeryan/ML-CaPsule/tree/master/Intelligent%20Network%20Intrusion%20Detection%20System%20using%20Machine%20Learning) |
 | Mental Health Risk Scorer | NLP & Transformers | Advanced | [View →](https://github.com/Niketkumardheeryan/ML-CaPsule/tree/master/Mental_Health_Text_Analysis_%26_Depression_Risk_Scorer) |
 | Code Vulnerability Classifier | ML & Transformers | Advanced | [View →](https://github.com/Niketkumardheeryan/ML-CaPsule/tree/master/Code%20Vulnerability%20Classifier) |
+| Course Lab R41-T047: Breast Cancer Wisconsin (Config Reproducibility) | ML & Testing | Beginner | [View →](./course-labs/r41-t047) |
 
 </details>
 

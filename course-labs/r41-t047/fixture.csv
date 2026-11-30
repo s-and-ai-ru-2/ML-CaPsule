@@ -1,0 +1,9 @@
+record_id,group_id,x1,x2,label,data_origin
+rec-00,grp-0,0,1,0,synthetic_smoke_fixture
+rec-01,grp-1,1,1,0,synthetic_smoke_fixture
+rec-02,grp-2,2,1,0,synthetic_smoke_fixture
+rec-03,grp-3,3,1,0,synthetic_smoke_fixture
+rec-04,grp-0,4,1,1,synthetic_smoke_fixture
+rec-05,grp-1,5,1,1,synthetic_smoke_fixture
+rec-06,grp-2,6,1,1,synthetic_smoke_fixture
+rec-07,grp-3,7,1,1,synthetic_smoke_fixture

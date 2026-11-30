@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "feature_ordering": [
+    "x1",
+    "x2"
+  ],
+  "split_ids": {
+    "train": {
+      "group_ids": [
+        "grp-0",
+        "grp-1"
+      ],
+      "record_ids": [
+        "rec-00",
+        "rec-01",
+        "rec-04",
+        "rec-05"
+      ]
+    },
+    "validation": {
+      "group_ids": [
+        "grp-2"
+      ],
+      "record_ids": [
+        "rec-02",
+        "rec-06"
+      ]
+    },
+    "test": {
+      "group_ids": [
+        "grp-3"
+      ],
+      "record_ids": [
+        "rec-03",
+        "rec-07"
+      ]
+    }
+  },
+  "algorithm_settings": {
+    "selection_method": "variance_then_abs_corr",
+    "top_k": 1,
+    "min_variance": 1e-09,
+    "classifier_kind": "nearest_centroid_selected",
+    "probability_threshold": 0.5
+  },
+  "data_origin": "synthetic_smoke_fixture_not_real_breast_cancer_wisconsin",
+  "claim_scope": "pipeline_interface_verification_only_not_real_world_or_clinical_performance",
+  "environment_versions": {
+    "python_version": "3.14.7",
+    "python_implementation": "CPython",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "external_dependencies": "none (Python standard library only)"
+  }
+}

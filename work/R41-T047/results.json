@@ -1,0 +1,84 @@
+{
+  "task": "R41-T047",
+  "student": "Khyati Chandrakar (2601010186)",
+  "project_section": "Breast cancer Wisconsin - feature selection",
+  "data_origin": "synthetic_smoke_fixture_not_real_breast_cancer_wisconsin",
+  "claim_scope": "pipeline_interface_verification_only_not_real_world_or_clinical_performance",
+  "tool_versions": {
+    "python": "3.14.7",
+    "python_implementation": "CPython",
+    "unittest": "Python 3.14.7 stdlib",
+    "git": "2.54.0 (Apple Git-157)",
+    "os": "Darwin 27.2.0 arm64",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "external_packages_required": "none (stdlib only)"
+  },
+  "inputs": {
+    "config_path": "course-labs/r41-t047/config.json",
+    "config_digest_sha256": "5996a90a90ab866d78608d89bc760d385d6d1a6614e0d82bceb62c328ccd0cdd",
+    "schema_version": "1.0.0",
+    "seed": 42,
+    "feature_ordering": ["x1", "x2"],
+    "algorithm_settings": {
+      "selection_method": "variance_then_abs_corr",
+      "top_k": 1,
+      "min_variance": 1e-09,
+      "classifier_kind": "nearest_centroid_selected",
+      "probability_threshold": 0.5
+    },
+    "fixture_path": "course-labs/r41-t047/fixture.csv",
+    "row_count": 8,
+    "x1": [0, 1, 2, 3, 4, 5, 6, 7],
+    "x2": [1, 1, 1, 1, 1, 1, 1, 1],
+    "label": [0, 0, 0, 0, 1, 1, 1, 1],
+    "split_ids": {
+      "train": ["rec-00", "rec-01", "rec-04", "rec-05"],
+      "validation": ["rec-02", "rec-06"],
+      "test": ["rec-03", "rec-07"]
+    }
+  },
+  "expected_vs_actual": [
+    {
+      "check": "test_count",
+      "expected": 7,
+      "actual": 7,
+      "status": "PASS"
+    },
+    {
+      "check": "config_roundtrip_digest_match",
+      "expected": "5996a90a90ab866d78608d89bc760d385d6d1a6614e0d82bceb62c328ccd0cdd",
+      "actual": "5996a90a90ab866d78608d89bc760d385d6d1a6614e0d82bceb62c328ccd0cdd",
+      "status": "PASS"
+    },
+    {
+      "check": "selected_features",
+      "expected": ["x1"],
+      "actual": ["x1"],
+      "status": "PASS"
+    },
+    {
+      "check": "reconstructed_predictions",
+      "expected": {"train": [0, 0, 1, 1], "validation": [0, 1], "test": [1, 1]},
+      "actual": {"train": [0, 0, 1, 1], "validation": [0, 1], "test": [1, 1]},
+      "status": "PASS"
+    },
+    {
+      "check": "unknown_field_and_incompatible_shape_rejected",
+      "expected": "ConfigurationError and InputShapeError raised",
+      "actual": "ConfigurationError and InputShapeError raised",
+      "status": "PASS"
+    },
+    {
+      "check": "environment_versions_recorded",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "check": "deliberate_failure_exit_code",
+      "expected": "non-zero (1)",
+      "actual": 1,
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+test_config_file_on_disk_matches_canonical_contract (test_pipeline.TestR41T047ConfigReproducibility.test_config_file_on_disk_matches_canonical_contract) ... ok
+test_literal_synthetic_fixture_schema_and_values (test_pipeline.TestR41T047ConfigReproducibility.test_literal_synthetic_fixture_schema_and_values) ... ok
+test_rejects_contradictory_settings_and_split_leakage (test_pipeline.TestR41T047ConfigReproducibility.test_rejects_contradictory_settings_and_split_leakage) ... ok
+test_rejects_incompatible_input_shape (test_pipeline.TestR41T047ConfigReproducibility.test_rejects_incompatible_input_shape) ... ok
+test_rejects_oversized_fixture_and_unfitted_predict (test_pipeline.TestR41T047ConfigReproducibility.test_rejects_oversized_fixture_and_unfitted_predict) ... ok
+test_rejects_unknown_config_fields_and_bad_schema_version (test_pipeline.TestR41T047ConfigReproducibility.test_rejects_unknown_config_fields_and_bad_schema_version) ... ok
+test_reloaded_config_reconstructs_same_split_and_predictions (test_pipeline.TestR41T047ConfigReproducibility.test_reloaded_config_reconstructs_same_split_and_predictions) ... FAIL
+
+======================================================================
+FAIL: test_reloaded_config_reconstructs_same_split_and_predictions (test_pipeline.TestR41T047ConfigReproducibility.test_reloaded_config_reconstructs_same_split_and_predictions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/khyati/.gemini/antigravity/scratch/ML-CaPsule/course-labs/r41-t047/test_pipeline.py", line 53, in test_reloaded_config_reconstructs_same_split_and_predictions
+    self.assertEqual(first_run["selected_features"], ["nonexistent_feature"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['x1'] != ['nonexistent_feature']
+
+First differing element 0:
+'x1'
+'nonexistent_feature'
+
+- ['x1']
++ ['nonexistent_feature']
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.012s
+
+FAILED (failures=1)
+EXIT_CODE=1

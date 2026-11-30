@@ -54,6 +54,7 @@
 | Ensemble Methds in ML | Bagging, Boosting, Random Forest | [View](./Ensemble%20Methds%20in%20ML) |
 | ensemble-methods-notebooks-master | Ensemble methods, scikit-learn | [View](./ensemble-methods-notebooks-master) |
 | HyperParameter Tuning | GridSearchCV, RandomizedSearchCV | [View](./HyperParameter%20Tuning) |
+| Course Lab R41-T047 (Breast Cancer Wisconsin Config Reproducibility) | feature selection, reproducible config, unittest | [View](./course-labs/r41-t047) |
 | Outlier Detection | IQR, Z-score, visualization | [View](./Outlier%20Detection) |
 | Class Imbalance problem | SMOTE, oversampling | [View](./Class%20Imbalance%20problem) |
 | Random Oversampler | imbalanced-learn, SMOTE | [View](./Random%20Oversampler) |

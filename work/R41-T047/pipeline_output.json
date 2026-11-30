@@ -1,0 +1,169 @@
+{
+  "task": "R41-T047",
+  "project_section": "Breast cancer Wisconsin - feature selection",
+  "data_origin": "synthetic_smoke_fixture_not_real_breast_cancer_wisconsin",
+  "claim_scope": "pipeline_interface_verification_only_not_real_world_or_clinical_performance",
+  "config_digest_sha256": "5996a90a90ab866d78608d89bc760d385d6d1a6614e0d82bceb62c328ccd0cdd",
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "feature_ordering": [
+    "x1",
+    "x2"
+  ],
+  "selected_features": [
+    "x1"
+  ],
+  "train_feature_scores": {
+    "x1": {
+      "train_variance": 4.25,
+      "train_abs_corr": 0.970143,
+      "input_index": 0
+    },
+    "x2": {
+      "train_variance": 0.0,
+      "train_abs_corr": 0.0,
+      "input_index": 1
+    }
+  },
+  "recorded_environment_versions": {
+    "python_version": "3.14.7",
+    "python_implementation": "CPython",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "external_dependencies": "none (Python standard library only)"
+  },
+  "runtime_environment_versions": {
+    "python_version": "3.14.7",
+    "python_implementation": "CPython",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "external_dependencies": "none (Python standard library only)"
+  },
+  "splits": {
+    "train": {
+      "record_ids": [
+        "rec-00",
+        "rec-01",
+        "rec-04",
+        "rec-05"
+      ],
+      "group_ids": [
+        "grp-0",
+        "grp-1",
+        "grp-0",
+        "grp-1"
+      ],
+      "labels": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "predictions": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "probabilities": [
+        [
+          0.999955,
+          4.5e-05
+        ],
+        [
+          0.997527,
+          0.002473
+        ],
+        [
+          0.002473,
+          0.997527
+        ],
+        [
+          4.5e-05,
+          0.999955
+        ]
+      ],
+      "prediction_shape": [
+        4
+      ],
+      "probability_shape": [
+        4,
+        2
+      ],
+      "log_loss": 0.001261,
+      "accuracy": 1.0
+    },
+    "validation": {
+      "record_ids": [
+        "rec-02",
+        "rec-06"
+      ],
+      "group_ids": [
+        "grp-2",
+        "grp-2"
+      ],
+      "labels": [
+        0,
+        1
+      ],
+      "predictions": [
+        0,
+        1
+      ],
+      "probabilities": [
+        [
+          0.880797,
+          0.119203
+        ],
+        [
+          1e-06,
+          0.999999
+        ]
+      ],
+      "prediction_shape": [
+        2
+      ],
+      "probability_shape": [
+        2,
+        2
+      ],
+      "log_loss": 0.063464,
+      "accuracy": 1.0
+    },
+    "test": {
+      "record_ids": [
+        "rec-03",
+        "rec-07"
+      ],
+      "group_ids": [
+        "grp-3",
+        "grp-3"
+      ],
+      "labels": [
+        0,
+        1
+      ],
+      "predictions": [
+        1,
+        1
+      ],
+      "probabilities": [
+        [
+          0.119203,
+          0.880797
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "prediction_shape": [
+        2
+      ],
+      "probability_shape": [
+        2,
+        2
+      ],
+      "log_loss": 1.063464,
+      "accuracy": 0.5
+    }
+  }
+}
