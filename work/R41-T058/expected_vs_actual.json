@@ -1,0 +1,91 @@
+{
+  "task_id": "R41-T058",
+  "pipeline_verification_only": true,
+  "expected": {
+    "nearest_centroid_assignments": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "injected_error_record_id": "p3",
+    "injected_error_count": 1
+  },
+  "actual": {
+    "task_id": "R41-T058",
+    "is_synthetic": true,
+    "pipeline_verification_only": true,
+    "splits": {
+      "train": [
+        "p1",
+        "p4"
+      ],
+      "validation": [
+        "p2",
+        "p5"
+      ],
+      "test": [
+        "p3",
+        "p6"
+      ]
+    },
+    "fixed_centroids": {
+      "0": [
+        0.0,
+        0.0
+      ],
+      "1": [
+        5.0,
+        5.0
+      ]
+    },
+    "nearest_centroid_assignments": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "clean_report": {
+      "task_id": "R41-T058",
+      "is_synthetic": true,
+      "pipeline_verification_only": true,
+      "summary": {
+        "total_records": 6,
+        "correct_count": 6,
+        "error_count": 0,
+        "counts_by_reason": {}
+      },
+      "error_rows": []
+    },
+    "injected_error_report": {
+      "task_id": "R41-T058",
+      "is_synthetic": true,
+      "pipeline_verification_only": true,
+      "summary": {
+        "total_records": 6,
+        "correct_count": 5,
+        "error_count": 1,
+        "counts_by_reason": {
+          "deliberately_injected_wrong_prediction": 1
+        }
+      },
+      "error_rows": [
+        {
+          "record_id": "p3",
+          "expected_value": 0,
+          "predicted_value": 1,
+          "reason_category": "deliberately_injected_wrong_prediction"
+        }
+      ]
+    }
+  },
+  "checks": {
+    "unittest_returncode": 0,
+    "deliberate_mismatch_exited_nonzero": true,
+    "deliberate_mismatch_returncode": 1
+  }
+}
