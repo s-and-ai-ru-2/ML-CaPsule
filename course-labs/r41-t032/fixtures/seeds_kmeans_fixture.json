@@ -1,0 +1,27 @@
+{
+  "fixture_name": "r41_t032_seeds_kmeans_synthetic_fixture",
+  "task_id": "R41-T032",
+  "target_section": "Seeds (UCI) - k-means",
+  "data_origin": "synthetic",
+  "is_synthetic": true,
+  "pipeline_verification_only": true,
+  "real_dataset_substitute": false,
+  "disclaimer": "Explicitly synthetic 6-point fixture for deterministic split-manifest and nearest-centroid pipeline verification only. Not a substitute for the UCI Seeds dataset and not evidence of real-world or clinical performance.",
+  "schema": {
+    "required_fields": ["record_id", "x1", "x2"],
+    "optional_isolation_fields": ["group_id", "user_id", "timestamp"]
+  },
+  "records": [
+    {"record_id": "seed-01", "x1": 0.0, "x2": 0.0, "group_id": "grp-a", "timestamp": 1},
+    {"record_id": "seed-02", "x1": 0.0, "x2": 1.0, "group_id": "grp-a", "timestamp": 2},
+    {"record_id": "seed-03", "x1": 1.0, "x2": 0.0, "group_id": "grp-b", "timestamp": 3},
+    {"record_id": "seed-04", "x1": 5.0, "x2": 5.0, "group_id": "grp-c", "timestamp": 4},
+    {"record_id": "seed-05", "x1": 5.0, "x2": 6.0, "group_id": "grp-d", "timestamp": 5},
+    {"record_id": "seed-06", "x1": 6.0, "x2": 5.0, "group_id": "grp-e", "timestamp": 6}
+  ],
+  "fixed_centroids": [
+    [0.0, 0.0],
+    [5.0, 5.0]
+  ],
+  "expected_nearest_centroid_assignments": [0, 0, 0, 1, 1, 1]
+}

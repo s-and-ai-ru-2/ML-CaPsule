@@ -1,0 +1,24 @@
+$ python3 -m unittest discover -s course-labs/r41-t032 -p "test_*.py" -v
+test_fixture_is_explicitly_labeled_synthetic (test_pipeline.SeedsKMeansFixtureTests.test_fixture_is_explicitly_labeled_synthetic) ... ok
+test_six_points_fixed_centroid_assignments (test_pipeline.SeedsKMeansFixtureTests.test_six_points_fixed_centroid_assignments) ... ok
+test_chronological_split_and_rejects_out_of_order_timestamps (test_pipeline.SplitManifestIsolationTests.test_chronological_split_and_rejects_out_of_order_timestamps) ... ok
+test_deliberate_expected_result_change_fails_nonzero (test_pipeline.SplitManifestIsolationTests.test_deliberate_expected_result_change_fails_nonzero) ... ok
+test_group_and_user_isolation_rejects_cross_split_group (test_pipeline.SplitManifestIsolationTests.test_group_and_user_isolation_rejects_cross_split_group) ... ok
+test_manifest_writes_exact_record_ids (test_pipeline.SplitManifestIsolationTests.test_manifest_writes_exact_record_ids) ... ok
+test_rejects_overlapping_record_ids (test_pipeline.SplitManifestIsolationTests.test_rejects_overlapping_record_ids) ... ok
+test_repeated_runs_produce_identical_disjoint_manifest (test_pipeline.SplitManifestIsolationTests.test_repeated_runs_produce_identical_disjoint_manifest) ... ok
+test_train_only_kmeans_fit_independent_of_held_out_data (test_pipeline.SplitManifestIsolationTests.test_train_only_kmeans_fit_independent_of_held_out_data) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.040s
+
+OK
+EXIT=0
+
+$ python3 course-labs/r41-t032/run_checks.py --evidence-dir work/R41-T032
+CHECKS PASSED: {"status": "passed", "assignments": [0, 0, 0, 1, 1, 1], "group_manifest_sha256": "ebe1716bc57ed01bdc5d36bcf735ccebd679d8b72884171f745f76d66cc470d0", "chrono_manifest_sha256": "f710a4d0efa0eea101744a35128c06f58fc023d2fa1592b13accec29af0e6b7e", "leakage_rejected": true}
+EXIT=0
+
+$ python3 course-labs/r41-t032/run_checks.py --simulate-expected-mismatch
+CHECK FAILED (AssertionError): Fixed-centroid assignment mismatch: expected [1, 0, 0, 1, 1, 1], got [0, 0, 0, 1, 1, 1]
+EXIT=1

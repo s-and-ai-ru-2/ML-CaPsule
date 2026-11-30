@@ -1,0 +1,164 @@
+{
+  "task_id": "R41-T032",
+  "data_origin": "synthetic",
+  "pipeline_verification_only": true,
+  "fixed_centroid_check": {
+    "centroids": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        5.0,
+        5.0
+      ]
+    ],
+    "expected_assignments": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "actual_assignments": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "passed": true
+  },
+  "deterministic_group_manifest": {
+    "task_id": "R41-T032",
+    "data_origin": "synthetic",
+    "pipeline_verification_only": true,
+    "seed": 42,
+    "split_mode": "group",
+    "total_records": 16,
+    "splits": {
+      "train": [
+        "syn-seed-07",
+        "syn-seed-08",
+        "syn-seed-09",
+        "syn-seed-10",
+        "syn-seed-13",
+        "syn-seed-14",
+        "syn-seed-15",
+        "syn-seed-16"
+      ],
+      "validation": [
+        "syn-seed-05",
+        "syn-seed-06",
+        "syn-seed-11",
+        "syn-seed-12"
+      ],
+      "test": [
+        "syn-seed-01",
+        "syn-seed-02",
+        "syn-seed-03",
+        "syn-seed-04"
+      ]
+    },
+    "counts": {
+      "train": 8,
+      "validation": 4,
+      "test": 4
+    },
+    "manifest_sha256": "ebe1716bc57ed01bdc5d36bcf735ccebd679d8b72884171f745f76d66cc470d0",
+    "disclaimer": "Synthetic fixture results are for pipeline verification only, not evidence of UCI Seeds real-world or clinical performance."
+  },
+  "chronological_manifest": {
+    "task_id": "R41-T032",
+    "data_origin": "synthetic",
+    "pipeline_verification_only": true,
+    "seed": 42,
+    "split_mode": "chronological",
+    "total_records": 6,
+    "splits": {
+      "train": [
+        "seed-01",
+        "seed-02",
+        "seed-03"
+      ],
+      "validation": [
+        "seed-04",
+        "seed-05"
+      ],
+      "test": [
+        "seed-06"
+      ]
+    },
+    "counts": {
+      "train": 3,
+      "validation": 2,
+      "test": 1
+    },
+    "manifest_sha256": "f710a4d0efa0eea101744a35128c06f58fc023d2fa1592b13accec29af0e6b7e",
+    "disclaimer": "Synthetic fixture results are for pipeline verification only, not evidence of UCI Seeds real-world or clinical performance."
+  },
+  "leakage_rejection_verified": true,
+  "bounded_kmeans_pipeline": {
+    "task_id": "R41-T032",
+    "data_origin": "synthetic",
+    "pipeline_verification_only": true,
+    "fit_scope": "train_only",
+    "manifest": {
+      "task_id": "R41-T032",
+      "data_origin": "synthetic",
+      "pipeline_verification_only": true,
+      "seed": 42,
+      "split_mode": "group",
+      "total_records": 16,
+      "splits": {
+        "train": [
+          "syn-seed-07",
+          "syn-seed-08",
+          "syn-seed-09",
+          "syn-seed-10",
+          "syn-seed-13",
+          "syn-seed-14",
+          "syn-seed-15",
+          "syn-seed-16"
+        ],
+        "validation": [
+          "syn-seed-05",
+          "syn-seed-06",
+          "syn-seed-11",
+          "syn-seed-12"
+        ],
+        "test": [
+          "syn-seed-01",
+          "syn-seed-02",
+          "syn-seed-03",
+          "syn-seed-04"
+        ]
+      },
+      "counts": {
+        "train": 8,
+        "validation": 4,
+        "test": 4
+      },
+      "manifest_sha256": "ebe1716bc57ed01bdc5d36bcf735ccebd679d8b72884171f745f76d66cc470d0",
+      "disclaimer": "Synthetic fixture results are for pipeline verification only, not evidence of UCI Seeds real-world or clinical performance."
+    },
+    "centroids": [
+      [
+        5.0662087499999995,
+        5.01544725
+      ],
+      [
+        0.015965749999999987,
+        -0.19418475000000002
+      ]
+    ],
+    "split_inertia": {
+      "train": 0.8585362241990001,
+      "validation": 0.3114323050875001,
+      "test": 0.2946876372455001
+    },
+    "disclaimer": "Synthetic fixture results are for pipeline verification only, not evidence of UCI Seeds real-world or clinical performance."
+  }
+}
