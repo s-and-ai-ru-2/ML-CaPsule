@@ -1,0 +1,26 @@
+=== Command: python3 -m unittest discover -s course-labs/r41-t031 -p "test_*.py" -v ===
+Exit code: 0
+test_collinear_four_points_projection_and_reconstruction (test_pca_projection_and_svm.CollinearPCAProjectionTests.test_collinear_four_points_projection_and_reconstruction) ... ok
+test_deliberate_expected_result_change_fails (test_pca_projection_and_svm.CollinearPCAProjectionTests.test_deliberate_expected_result_change_fails) ... ok
+test_fixture_is_explicitly_labeled_synthetic (test_pca_projection_and_svm.CollinearPCAProjectionTests.test_fixture_is_explicitly_labeled_synthetic) ... ok
+test_reversed_component_sign_recovers_exact_points (test_pca_projection_and_svm.CollinearPCAProjectionTests.test_reversed_component_sign_recovers_exact_points) ... ok
+test_fixed_seed_reproducibility_and_explicit_labels (test_pca_projection_and_svm.SyntheticPCASVMSeparationTests.test_fixed_seed_reproducibility_and_explicit_labels) ... ok
+test_no_test_leakage_into_pca_or_hyperparameter_selection (test_pca_projection_and_svm.SyntheticPCASVMSeparationTests.test_no_test_leakage_into_pca_or_hyperparameter_selection) ... ok
+test_rejects_overlapping_split_ids_and_invalid_split_records (test_pca_projection_and_svm.SyntheticPCASVMSeparationTests.test_rejects_overlapping_split_ids_and_invalid_split_records) ... ok
+test_duplicate_record_id_and_mixed_batch_never_silently_dropped (test_schema_validator.SchemaValidatorTests.test_duplicate_record_id_and_mixed_batch_never_silently_dropped) ... ok
+test_empty_batch_and_single_mapping_rejection (test_schema_validator.SchemaValidatorTests.test_empty_batch_and_single_mapping_rejection) ... ok
+test_malformed_numeric_data_fails_with_specific_reasons (test_schema_validator.SchemaValidatorTests.test_malformed_numeric_data_fails_with_specific_reasons) ... ok
+test_malformed_tensor_data_fails_with_specific_reasons (test_schema_validator.SchemaValidatorTests.test_malformed_tensor_data_fails_with_specific_reasons) ... ok
+test_malformed_text_data_fails_with_specific_reasons (test_schema_validator.SchemaValidatorTests.test_malformed_text_data_fails_with_specific_reasons) ... ok
+test_missing_and_invalid_record_ids_report_exact_reasons (test_schema_validator.SchemaValidatorTests.test_missing_and_invalid_record_ids_report_exact_reasons) ... ok
+test_missing_fields_unexpected_fields_and_non_mapping_records (test_schema_validator.SchemaValidatorTests.test_missing_fields_unexpected_fields_and_non_mapping_records) ... ok
+test_valid_collinear_fixture_passes (test_schema_validator.SchemaValidatorTests.test_valid_collinear_fixture_passes) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.040s
+
+OK
+
+=== Command: python3 course-labs/r41-t031/run_checks.py --simulate-expected-mismatch ===
+Exit code: 1
+CHECK FAILED (AssertionError): reconstructed_points[3][1] mismatch: expected 999.0, got 1.9999999999999996 (diff=997.0 > tol=1e-09)

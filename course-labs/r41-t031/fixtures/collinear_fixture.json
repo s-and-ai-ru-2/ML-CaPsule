@@ -1,0 +1,36 @@
+{
+  "fixture_id": "r41-t031-collinear-4pt",
+  "project_section": "sklearn digits - PCA + SVM (bounded projection component)",
+  "data_origin": "synthetic",
+  "is_synthetic": true,
+  "pipeline_verification_only": true,
+  "real_dataset_substitute": false,
+  "disclaimer": "Simulated synthetic fixture for pipeline verification only. Do not cite these results as sklearn.datasets.load_digits, real-world, or clinical performance.",
+  "schema": {
+    "required_fields": ["record_id", "x1", "x2"],
+    "strict_fields": true,
+    "fields": {
+      "record_id": "Unique non-empty UTF-8 string without leading/trailing whitespace or control characters",
+      "x1": "Finite real scalar (int or float; excludes bool, str, None, NaN, Inf, complex, containers/tensors)",
+      "x2": "Finite real scalar (int or float; excludes bool, str, None, NaN, Inf, complex, containers/tensors)"
+    }
+  },
+  "expected": {
+    "centered_mean": [0.0, 0.0],
+    "unit_component_up_to_sign": [0.7071067811865475, 0.7071067811865475],
+    "explained_variance_ratio_1d": 1.0,
+    "tolerance": 1e-9,
+    "reconstructed_points": [
+      [-2.0, -2.0],
+      [-1.0, -1.0],
+      [1.0, 1.0],
+      [2.0, 2.0]
+    ]
+  },
+  "records": [
+    {"record_id": "collinear-01", "x1": -2.0, "x2": -2.0},
+    {"record_id": "collinear-02", "x1": -1.0, "x2": -1.0},
+    {"record_id": "collinear-03", "x1": 1.0, "x2": 1.0},
+    {"record_id": "collinear-04", "x1": 2.0, "x2": 2.0}
+  ]
+}

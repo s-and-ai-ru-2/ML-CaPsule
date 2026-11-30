@@ -1,0 +1,493 @@
+{
+  "collinear_fixture": {
+    "fixture_id": "r41-t031-collinear-4pt",
+    "project_section": "sklearn digits - PCA + SVM (bounded projection component)",
+    "data_origin": "synthetic",
+    "is_synthetic": true,
+    "pipeline_verification_only": true,
+    "real_dataset_substitute": false,
+    "disclaimer": "Simulated synthetic fixture for pipeline verification only. Do not cite these results as sklearn.datasets.load_digits, real-world, or clinical performance.",
+    "schema": {
+      "required_fields": [
+        "record_id",
+        "x1",
+        "x2"
+      ],
+      "strict_fields": true,
+      "fields": {
+        "record_id": "Unique non-empty UTF-8 string without leading/trailing whitespace or control characters",
+        "x1": "Finite real scalar (int or float; excludes bool, str, None, NaN, Inf, complex, containers/tensors)",
+        "x2": "Finite real scalar (int or float; excludes bool, str, None, NaN, Inf, complex, containers/tensors)"
+      }
+    },
+    "expected": {
+      "centered_mean": [
+        0.0,
+        0.0
+      ],
+      "unit_component_up_to_sign": [
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      "explained_variance_ratio_1d": 1.0,
+      "tolerance": 1e-09,
+      "reconstructed_points": [
+        [
+          -2.0,
+          -2.0
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          2.0,
+          2.0
+        ]
+      ]
+    },
+    "records": [
+      {
+        "record_id": "collinear-01",
+        "x1": -2.0,
+        "x2": -2.0
+      },
+      {
+        "record_id": "collinear-02",
+        "x1": -1.0,
+        "x2": -1.0
+      },
+      {
+        "record_id": "collinear-03",
+        "x1": 1.0,
+        "x2": 1.0
+      },
+      {
+        "record_id": "collinear-04",
+        "x1": 2.0,
+        "x2": 2.0
+      }
+    ]
+  },
+  "negative_schema_cases": [
+    {
+      "case_name": "missing_and_invalid_record_id",
+      "records": [
+        {
+          "x1": -2.0,
+          "x2": -2.0
+        },
+        {
+          "record_id": "",
+          "x1": -1.0,
+          "x2": -1.0
+        },
+        {
+          "record_id": null,
+          "x1": 1.0,
+          "x2": 1.0
+        }
+      ],
+      "expected_rejected_count": 3,
+      "expected_fields": [
+        "record_id",
+        "record_id",
+        "record_id"
+      ]
+    },
+    {
+      "case_name": "malformed_numeric_text_and_tensor_data",
+      "records": [
+        {
+          "record_id": "bad-nan",
+          "x1": "<float:NaN>",
+          "x2": 1.0
+        },
+        {
+          "record_id": "bad-inf",
+          "x1": 1.0,
+          "x2": "<float:+Inf>"
+        },
+        {
+          "record_id": "bad-bool",
+          "x1": true,
+          "x2": 2.0
+        },
+        {
+          "record_id": "bad-text",
+          "x1": "invalid_float",
+          "x2": 2.0
+        },
+        {
+          "record_id": "bad-tensor",
+          "x1": [
+            1.0,
+            2.0
+          ],
+          "x2": [
+            [
+              3.0
+            ]
+          ]
+        }
+      ],
+      "expected_rejected_count": 5,
+      "expected_fields": [
+        "x1",
+        "x2",
+        "x1",
+        "x1",
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "case_name": "duplicate_record_id_without_silent_drop",
+      "records": [
+        {
+          "record_id": "dup-01",
+          "x1": -2.0,
+          "x2": -2.0
+        },
+        {
+          "record_id": "dup-01",
+          "x1": -1.0,
+          "x2": -1.0
+        },
+        {
+          "record_id": "valid-02",
+          "x1": 1.0,
+          "x2": 1.0
+        }
+      ],
+      "expected_rejected_count": 1,
+      "expected_fields": [
+        "record_id"
+      ]
+    }
+  ],
+  "synthetic_pca_svm_splits": {
+    "metadata": {
+      "data_origin": "synthetic",
+      "is_synthetic": true,
+      "pipeline_verification_only": true,
+      "real_dataset_substitute": false,
+      "disclaimer": "Synthetic fixture results are for pipeline verification only, not evidence of sklearn.datasets.load_digits, real-world, or clinical performance.",
+      "seed": 42,
+      "schema_fields": [
+        "record_id",
+        "x1",
+        "x2"
+      ],
+      "split_sizes": {
+        "train": 24,
+        "validation": 12,
+        "test": 12
+      }
+    },
+    "train_records": [
+      {
+        "record_id": "syn-train-00",
+        "x1": -2.025473,
+        "x2": -2.086603
+      },
+      {
+        "record_id": "syn-train-01",
+        "x1": -2.167386,
+        "x2": -1.919197
+      },
+      {
+        "record_id": "syn-train-02",
+        "x1": -1.784923,
+        "x2": -2.314317
+      },
+      {
+        "record_id": "syn-train-03",
+        "x1": -1.823499,
+        "x2": -1.918018
+      },
+      {
+        "record_id": "syn-train-04",
+        "x1": -2.104863,
+        "x2": -2.063891
+      },
+      {
+        "record_id": "syn-train-05",
+        "x1": -2.115347,
+        "x2": -1.703967
+      },
+      {
+        "record_id": "syn-train-06",
+        "x1": -1.764163,
+        "x2": -1.725093
+      },
+      {
+        "record_id": "syn-train-07",
+        "x1": -2.107771,
+        "x2": -2.466508
+      },
+      {
+        "record_id": "syn-train-08",
+        "x1": -2.135964,
+        "x2": -1.672427
+      },
+      {
+        "record_id": "syn-train-09",
+        "x1": -1.965004,
+        "x2": -2.002595
+      },
+      {
+        "record_id": "syn-train-10",
+        "x1": -1.536235,
+        "x2": -2.050141
+      },
+      {
+        "record_id": "syn-train-11",
+        "x1": -2.208132,
+        "x2": -2.034763
+      },
+      {
+        "record_id": "syn-train-12",
+        "x1": 2.382212,
+        "x2": 2.297137
+      },
+      {
+        "record_id": "syn-train-13",
+        "x1": 2.102585,
+        "x2": 2.190341
+      },
+      {
+        "record_id": "syn-train-14",
+        "x1": 2.501045,
+        "x2": 2.107462
+      },
+      {
+        "record_id": "syn-train-15",
+        "x1": 2.48873,
+        "x2": 1.953266
+      },
+      {
+        "record_id": "syn-train-16",
+        "x1": 1.088364,
+        "x2": 0.873796
+      },
+      {
+        "record_id": "syn-train-17",
+        "x1": 1.488975,
+        "x2": 1.798692
+      },
+      {
+        "record_id": "syn-train-18",
+        "x1": 2.473843,
+        "x2": 2.042835
+      },
+      {
+        "record_id": "syn-train-19",
+        "x1": 2.506712,
+        "x2": 2.15238
+      },
+      {
+        "record_id": "syn-train-20",
+        "x1": 2.018414,
+        "x2": 1.914504
+      },
+      {
+        "record_id": "syn-train-21",
+        "x1": 1.899783,
+        "x2": 2.189215
+      },
+      {
+        "record_id": "syn-train-22",
+        "x1": 2.186433,
+        "x2": 2.310136
+      },
+      {
+        "record_id": "syn-train-23",
+        "x1": 2.168184,
+        "x2": 2.337357
+      }
+    ],
+    "train_labels": {
+      "syn-train-00": 0,
+      "syn-train-01": 0,
+      "syn-train-02": 0,
+      "syn-train-03": 0,
+      "syn-train-04": 0,
+      "syn-train-05": 0,
+      "syn-train-06": 0,
+      "syn-train-07": 0,
+      "syn-train-08": 0,
+      "syn-train-09": 0,
+      "syn-train-10": 0,
+      "syn-train-11": 0,
+      "syn-train-12": 1,
+      "syn-train-13": 1,
+      "syn-train-14": 1,
+      "syn-train-15": 1,
+      "syn-train-16": 1,
+      "syn-train-17": 1,
+      "syn-train-18": 1,
+      "syn-train-19": 1,
+      "syn-train-20": 1,
+      "syn-train-21": 1,
+      "syn-train-22": 1,
+      "syn-train-23": 1
+    },
+    "validation_records": [
+      {
+        "record_id": "syn-val-00",
+        "x1": -2.117026,
+        "x2": -2.370655
+      },
+      {
+        "record_id": "syn-val-01",
+        "x1": -2.271044,
+        "x2": -2.094505
+      },
+      {
+        "record_id": "syn-val-02",
+        "x1": -2.510179,
+        "x2": -1.684365
+      },
+      {
+        "record_id": "syn-val-03",
+        "x1": -2.124375,
+        "x2": -2.512885
+      },
+      {
+        "record_id": "syn-val-04",
+        "x1": -1.952484,
+        "x2": -1.449784
+      },
+      {
+        "record_id": "syn-val-05",
+        "x1": -1.951085,
+        "x2": -1.655579
+      },
+      {
+        "record_id": "syn-val-06",
+        "x1": 2.57134,
+        "x2": 2.538096
+      },
+      {
+        "record_id": "syn-val-07",
+        "x1": 1.540658,
+        "x2": 1.35254
+      },
+      {
+        "record_id": "syn-val-08",
+        "x1": 2.625798,
+        "x2": 2.115381
+      },
+      {
+        "record_id": "syn-val-09",
+        "x1": 1.968274,
+        "x2": 2.057807
+      },
+      {
+        "record_id": "syn-val-10",
+        "x1": 1.749342,
+        "x2": 2.005185
+      },
+      {
+        "record_id": "syn-val-11",
+        "x1": 1.815499,
+        "x2": 2.636241
+      }
+    ],
+    "validation_labels": {
+      "syn-val-00": 0,
+      "syn-val-01": 0,
+      "syn-val-02": 0,
+      "syn-val-03": 0,
+      "syn-val-04": 0,
+      "syn-val-05": 0,
+      "syn-val-06": 1,
+      "syn-val-07": 1,
+      "syn-val-08": 1,
+      "syn-val-09": 1,
+      "syn-val-10": 1,
+      "syn-val-11": 1
+    },
+    "test_records": [
+      {
+        "record_id": "syn-test-00",
+        "x1": -1.651161,
+        "x2": -1.866617
+      },
+      {
+        "record_id": "syn-test-01",
+        "x1": -2.071484,
+        "x2": -2.365492
+      },
+      {
+        "record_id": "syn-test-02",
+        "x1": -1.52945,
+        "x2": -1.729855
+      },
+      {
+        "record_id": "syn-test-03",
+        "x1": -2.159784,
+        "x2": -1.894866
+      },
+      {
+        "record_id": "syn-test-04",
+        "x1": -2.229449,
+        "x2": -2.333273
+      },
+      {
+        "record_id": "syn-test-05",
+        "x1": -2.524735,
+        "x2": -2.907449
+      },
+      {
+        "record_id": "syn-test-06",
+        "x1": 1.705705,
+        "x2": 1.852699
+      },
+      {
+        "record_id": "syn-test-07",
+        "x1": 2.467424,
+        "x2": 2.460895
+      },
+      {
+        "record_id": "syn-test-08",
+        "x1": 2.071954,
+        "x2": 2.13134
+      },
+      {
+        "record_id": "syn-test-09",
+        "x1": 2.263941,
+        "x2": 2.57979
+      },
+      {
+        "record_id": "syn-test-10",
+        "x1": 2.285153,
+        "x2": 1.92773
+      },
+      {
+        "record_id": "syn-test-11",
+        "x1": 2.283974,
+        "x2": 2.418695
+      }
+    ],
+    "test_labels": {
+      "syn-test-00": 0,
+      "syn-test-01": 0,
+      "syn-test-02": 0,
+      "syn-test-03": 0,
+      "syn-test-04": 0,
+      "syn-test-05": 0,
+      "syn-test-06": 1,
+      "syn-test-07": 1,
+      "syn-test-08": 1,
+      "syn-test-09": 1,
+      "syn-test-10": 1,
+      "syn-test-11": 1
+    }
+  }
+}

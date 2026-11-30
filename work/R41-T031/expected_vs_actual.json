@@ -1,0 +1,555 @@
+{
+  "task_id": "R41-T031",
+  "project_section": "sklearn digits - PCA + SVM (bounded component)",
+  "pipeline_verification_only": true,
+  "disclaimer": "Simulated synthetic fixture for pipeline verification only. Do not cite these results as sklearn.datasets.load_digits, real-world, or clinical performance.",
+  "valid_fixture_schema_check": {
+    "expected": {
+      "is_valid": true,
+      "valid_count": 4,
+      "rejected_count": 0
+    },
+    "actual": {
+      "is_valid": true,
+      "total_records": 4,
+      "valid_count": 4,
+      "rejected_count": 0,
+      "accounted_records": 4,
+      "batch_failures": [],
+      "failures": [],
+      "rejected_records": [],
+      "valid_records": [
+        {
+          "record_index": 0,
+          "record_id": "collinear-01",
+          "x1": -2.0,
+          "x2": -2.0
+        },
+        {
+          "record_index": 1,
+          "record_id": "collinear-02",
+          "x1": -1.0,
+          "x2": -1.0
+        },
+        {
+          "record_index": 2,
+          "record_id": "collinear-03",
+          "x1": 1.0,
+          "x2": 1.0
+        },
+        {
+          "record_index": 3,
+          "record_id": "collinear-04",
+          "x1": 2.0,
+          "x2": 2.0
+        }
+      ]
+    }
+  },
+  "negative_schema_checks": [
+    {
+      "case_name": "missing_and_invalid_record_id",
+      "expected": {
+        "is_valid": false,
+        "rejected_count": 3,
+        "fields": [
+          "record_id",
+          "record_id",
+          "record_id"
+        ]
+      },
+      "actual": {
+        "is_valid": false,
+        "total_records": 3,
+        "valid_count": 0,
+        "rejected_count": 3,
+        "accounted_records": 3,
+        "batch_failures": [],
+        "failures": [
+          {
+            "record_index": 0,
+            "record_id": null,
+            "field": "record_id",
+            "reason": "missing required field 'record_id'"
+          },
+          {
+            "record_index": 1,
+            "record_id": "",
+            "field": "record_id",
+            "reason": "missing ID: record_id must not be empty or whitespace-only"
+          },
+          {
+            "record_index": 2,
+            "record_id": null,
+            "field": "record_id",
+            "reason": "record_id must not be null/None"
+          }
+        ],
+        "rejected_records": [
+          {
+            "record_index": 0,
+            "record_id": null,
+            "raw_record": "{'x1': -2.0, 'x2': -2.0}",
+            "failures": [
+              {
+                "record_index": 0,
+                "record_id": null,
+                "field": "record_id",
+                "reason": "missing required field 'record_id'"
+              }
+            ]
+          },
+          {
+            "record_index": 1,
+            "record_id": "",
+            "raw_record": "{'record_id': '', 'x1': -1.0, 'x2': -1.0}",
+            "failures": [
+              {
+                "record_index": 1,
+                "record_id": "",
+                "field": "record_id",
+                "reason": "missing ID: record_id must not be empty or whitespace-only"
+              }
+            ]
+          },
+          {
+            "record_index": 2,
+            "record_id": null,
+            "raw_record": "{'record_id': None, 'x1': 1.0, 'x2': 1.0}",
+            "failures": [
+              {
+                "record_index": 2,
+                "record_id": null,
+                "field": "record_id",
+                "reason": "record_id must not be null/None"
+              }
+            ]
+          }
+        ],
+        "valid_records": []
+      }
+    },
+    {
+      "case_name": "malformed_numeric_text_and_tensor_data",
+      "expected": {
+        "is_valid": false,
+        "rejected_count": 5,
+        "fields": [
+          "x1",
+          "x2",
+          "x1",
+          "x1",
+          "x1",
+          "x2"
+        ]
+      },
+      "actual": {
+        "is_valid": false,
+        "total_records": 5,
+        "valid_count": 0,
+        "rejected_count": 5,
+        "accounted_records": 5,
+        "batch_failures": [],
+        "failures": [
+          {
+            "record_index": 0,
+            "record_id": "bad-nan",
+            "field": "x1",
+            "reason": "malformed numeric data: 'x1' is NaN"
+          },
+          {
+            "record_index": 1,
+            "record_id": "bad-inf",
+            "field": "x2",
+            "reason": "malformed numeric data: 'x2' is non-finite (+/-Infinity)"
+          },
+          {
+            "record_index": 2,
+            "record_id": "bad-bool",
+            "field": "x1",
+            "reason": "malformed numeric data: boolean is not allowed for 'x1'"
+          },
+          {
+            "record_index": 3,
+            "record_id": "bad-text",
+            "field": "x1",
+            "reason": "malformed text data: expected finite numeric scalar (int/float) for 'x1', got string 'invalid_float'"
+          },
+          {
+            "record_index": 4,
+            "record_id": "bad-tensor",
+            "field": "x1",
+            "reason": "malformed tensor data: expected 0-D scalar number for 'x1', got list (length=2)"
+          },
+          {
+            "record_index": 4,
+            "record_id": "bad-tensor",
+            "field": "x2",
+            "reason": "malformed tensor data: expected 0-D scalar number for 'x2', got list (length=1)"
+          }
+        ],
+        "rejected_records": [
+          {
+            "record_index": 0,
+            "record_id": "bad-nan",
+            "raw_record": "{'record_id': 'bad-nan', 'x1': nan, 'x2': 1.0}",
+            "failures": [
+              {
+                "record_index": 0,
+                "record_id": "bad-nan",
+                "field": "x1",
+                "reason": "malformed numeric data: 'x1' is NaN"
+              }
+            ]
+          },
+          {
+            "record_index": 1,
+            "record_id": "bad-inf",
+            "raw_record": "{'record_id': 'bad-inf', 'x1': 1.0, 'x2': inf}",
+            "failures": [
+              {
+                "record_index": 1,
+                "record_id": "bad-inf",
+                "field": "x2",
+                "reason": "malformed numeric data: 'x2' is non-finite (+/-Infinity)"
+              }
+            ]
+          },
+          {
+            "record_index": 2,
+            "record_id": "bad-bool",
+            "raw_record": "{'record_id': 'bad-bool', 'x1': True, 'x2': 2.0}",
+            "failures": [
+              {
+                "record_index": 2,
+                "record_id": "bad-bool",
+                "field": "x1",
+                "reason": "malformed numeric data: boolean is not allowed for 'x1'"
+              }
+            ]
+          },
+          {
+            "record_index": 3,
+            "record_id": "bad-text",
+            "raw_record": "{'record_id': 'bad-text', 'x1': 'invalid_float', 'x2': 2.0}",
+            "failures": [
+              {
+                "record_index": 3,
+                "record_id": "bad-text",
+                "field": "x1",
+                "reason": "malformed text data: expected finite numeric scalar (int/float) for 'x1', got string 'invalid_float'"
+              }
+            ]
+          },
+          {
+            "record_index": 4,
+            "record_id": "bad-tensor",
+            "raw_record": "{'record_id': 'bad-tensor', 'x1': [1.0, 2.0], 'x2': [[3.0]]}",
+            "failures": [
+              {
+                "record_index": 4,
+                "record_id": "bad-tensor",
+                "field": "x1",
+                "reason": "malformed tensor data: expected 0-D scalar number for 'x1', got list (length=2)"
+              },
+              {
+                "record_index": 4,
+                "record_id": "bad-tensor",
+                "field": "x2",
+                "reason": "malformed tensor data: expected 0-D scalar number for 'x2', got list (length=1)"
+              }
+            ]
+          }
+        ],
+        "valid_records": []
+      }
+    },
+    {
+      "case_name": "duplicate_record_id_without_silent_drop",
+      "expected": {
+        "is_valid": false,
+        "rejected_count": 1,
+        "fields": [
+          "record_id"
+        ]
+      },
+      "actual": {
+        "is_valid": false,
+        "total_records": 3,
+        "valid_count": 2,
+        "rejected_count": 1,
+        "accounted_records": 3,
+        "batch_failures": [],
+        "failures": [
+          {
+            "record_index": 1,
+            "record_id": "dup-01",
+            "field": "record_id",
+            "reason": "duplicate record_id 'dup-01' (first seen at record index 0)"
+          }
+        ],
+        "rejected_records": [
+          {
+            "record_index": 1,
+            "record_id": "dup-01",
+            "raw_record": "{'record_id': 'dup-01', 'x1': -1.0, 'x2': -1.0}",
+            "failures": [
+              {
+                "record_index": 1,
+                "record_id": "dup-01",
+                "field": "record_id",
+                "reason": "duplicate record_id 'dup-01' (first seen at record index 0)"
+              }
+            ]
+          }
+        ],
+        "valid_records": [
+          {
+            "record_index": 0,
+            "record_id": "dup-01",
+            "x1": -2.0,
+            "x2": -2.0
+          },
+          {
+            "record_index": 2,
+            "record_id": "valid-02",
+            "x1": 1.0,
+            "x2": 1.0
+          }
+        ]
+      }
+    }
+  ],
+  "collinear_projection_check": {
+    "expected": {
+      "centered_mean": [
+        0.0,
+        0.0
+      ],
+      "unit_component_up_to_sign": [
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      "explained_variance_ratio_1d": 1.0,
+      "tolerance": 1e-09,
+      "reconstructed_points": [
+        [
+          -2.0,
+          -2.0
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          2.0,
+          2.0
+        ]
+      ]
+    },
+    "actual": {
+      "data_origin": "synthetic",
+      "is_synthetic": true,
+      "pipeline_verification_only": true,
+      "disclaimer": "Synthetic fixture results are for pipeline verification only, not evidence of sklearn.datasets.load_digits, real-world, or clinical performance.",
+      "record_ids": [
+        "collinear-01",
+        "collinear-02",
+        "collinear-03",
+        "collinear-04"
+      ],
+      "input_points": [
+        [
+          -2.0,
+          -2.0
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          2.0,
+          2.0
+        ]
+      ],
+      "mean": [
+        0.0,
+        0.0
+      ],
+      "learned_component": [
+        0.7071067811865476,
+        0.7071067811865475
+      ],
+      "flipped_component": [
+        -0.7071067811865476,
+        -0.7071067811865475
+      ],
+      "explained_variance_ratio_1d": 1.0,
+      "component_alignment": {
+        "learned_component": [
+          0.7071067811865476,
+          0.7071067811865475
+        ],
+        "expected_unit_vector": [
+          0.7071067811865475,
+          0.7071067811865475
+        ],
+        "matched_sign": "+",
+        "abs_cosine_similarity": 0.9999999999999999,
+        "distance_positive_sign": 1.1102230246251565e-16,
+        "distance_negative_sign": 1.9999999999999998,
+        "min_distance_up_to_sign": 1.1102230246251565e-16,
+        "component_norm": 1.0
+      },
+      "flipped_component_alignment": {
+        "learned_component": [
+          -0.7071067811865476,
+          -0.7071067811865475
+        ],
+        "expected_unit_vector": [
+          0.7071067811865475,
+          0.7071067811865475
+        ],
+        "matched_sign": "-",
+        "abs_cosine_similarity": 0.9999999999999999,
+        "distance_positive_sign": 1.9999999999999998,
+        "distance_negative_sign": 1.1102230246251565e-16,
+        "min_distance_up_to_sign": 1.1102230246251565e-16,
+        "component_norm": 1.0
+      },
+      "projections_1d": [
+        -2.82842712474619,
+        -1.414213562373095,
+        1.414213562373095,
+        2.82842712474619
+      ],
+      "projections_1d_flipped": [
+        2.82842712474619,
+        1.414213562373095,
+        -1.414213562373095,
+        -2.82842712474619
+      ],
+      "reconstructed_points": [
+        [
+          -2.0,
+          -1.9999999999999996
+        ],
+        [
+          -1.0,
+          -0.9999999999999998
+        ],
+        [
+          1.0,
+          0.9999999999999998
+        ],
+        [
+          2.0,
+          1.9999999999999996
+        ]
+      ],
+      "reconstructed_points_flipped": [
+        [
+          -2.0,
+          -1.9999999999999996
+        ],
+        [
+          -1.0,
+          -0.9999999999999998
+        ],
+        [
+          1.0,
+          0.9999999999999998
+        ],
+        [
+          2.0,
+          1.9999999999999996
+        ]
+      ],
+      "max_abs_reconstruction_error": 4.440892098500626e-16,
+      "max_abs_reconstruction_error_flipped": 4.440892098500626e-16,
+      "reconstruction_rmse": 2.482534153247273e-16
+    }
+  },
+  "synthetic_pca_svm_pipeline_check": {
+    "expected": {
+      "is_synthetic": true,
+      "pipeline_verification_only": true,
+      "split_disjoint_verified": true,
+      "pca_fit_scope": "train_only",
+      "min_test_accuracy": 0.9
+    },
+    "actual": {
+      "data_origin": "synthetic",
+      "is_synthetic": true,
+      "pipeline_verification_only": true,
+      "real_dataset_substitute": false,
+      "disclaimer": "Synthetic fixture results are for pipeline verification only, not evidence of sklearn.datasets.load_digits, real-world, or clinical performance.",
+      "seed": 42,
+      "split_disjoint_verified": true,
+      "split_sizes": {
+        "train": 24,
+        "validation": 12,
+        "test": 12
+      },
+      "pca_fit_scope": "train_only",
+      "pca_mean_train": [
+        0.06527166666666667,
+        0.008733374999999996
+      ],
+      "pca_component_train": [
+        0.7141672450361635,
+        0.6999751039268872
+      ],
+      "pca_explained_variance_ratio_train": 0.9947999027873895,
+      "validation_model_selection": [
+        {
+          "C": 0.01,
+          "train_accuracy": 1.0,
+          "validation_accuracy": 1.0
+        },
+        {
+          "C": 0.1,
+          "train_accuracy": 1.0,
+          "validation_accuracy": 1.0
+        },
+        {
+          "C": 1.0,
+          "train_accuracy": 1.0,
+          "validation_accuracy": 1.0
+        },
+        {
+          "C": 10.0,
+          "train_accuracy": 1.0,
+          "validation_accuracy": 1.0
+        }
+      ],
+      "selected_C": 0.01,
+      "train_accuracy": 1.0,
+      "validation_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "svm_coef_1d": [
+        0.27415391753408
+      ],
+      "svm_intercept": 2.6454627767916183e-11
+    }
+  },
+  "unittest_discovery_check": {
+    "command": "python3 -m unittest discover -s course-labs/r41-t031 -p \"test_*.py\" -v",
+    "expected_returncode": 0,
+    "actual_returncode": 0
+  },
+  "deliberate_expected_mismatch_check": {
+    "command": "python3 course-labs/r41-t031/run_checks.py --simulate-expected-mismatch",
+    "expected_nonzero_exit": true,
+    "actual_returncode": 1,
+    "captured_output": "CHECK FAILED (AssertionError): reconstructed_points[3][1] mismatch: expected 999.0, got 1.9999999999999996 (diff=997.0 > tol=1e-09)"
+  }
+}
