@@ -1,0 +1,97 @@
+{
+  "fixture": {
+    "task_id": "R41-T057",
+    "project_section": "Bike-sharing demand - regression",
+    "is_synthetic": true,
+    "data_notice": "SYNTHETIC PIPELINE VERIFICATION FIXTURE ONLY. Not observations from the real Bike Sharing Demand dataset; do not use for real-world or clinical performance claims.",
+    "schema": [
+      "record_id",
+      "timestamp",
+      "value"
+    ],
+    "records": [
+      {
+        "record_id": "d1",
+        "timestamp": "2026-01-01",
+        "value": 10
+      },
+      {
+        "record_id": "d2",
+        "timestamp": "2026-01-02",
+        "value": 12
+      },
+      {
+        "record_id": "d3",
+        "timestamp": "2026-01-03",
+        "value": 11
+      },
+      {
+        "record_id": "d4",
+        "timestamp": "2026-01-04",
+        "value": 13
+      },
+      {
+        "record_id": "d5",
+        "timestamp": "2026-01-05",
+        "value": 15
+      },
+      {
+        "record_id": "d6",
+        "timestamp": "2026-01-06",
+        "value": 14
+      },
+      {
+        "record_id": "d7",
+        "timestamp": "2026-01-07",
+        "value": 16
+      },
+      {
+        "record_id": "d8",
+        "timestamp": "2026-01-08",
+        "value": 18
+      },
+      {
+        "record_id": "d9",
+        "timestamp": "2026-01-09",
+        "value": 17
+      },
+      {
+        "record_id": "d10",
+        "timestamp": "2026-01-10",
+        "value": 19
+      }
+    ]
+  },
+  "config": {
+    "seed": 42,
+    "schema_version": "1.0.0",
+    "feature_ordering": [
+      "time_index",
+      "lag_1"
+    ],
+    "split_ids": {
+      "train": [
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5",
+        "d6"
+      ],
+      "validation": [
+        "d7",
+        "d8"
+      ],
+      "test": [
+        "d9",
+        "d10"
+      ]
+    },
+    "algorithm_settings": {
+      "model_type": "ols_trend_lag1",
+      "shuffle": false,
+      "fit_intercept": true,
+      "regularization_l2": 1e-06
+    }
+  }
+}

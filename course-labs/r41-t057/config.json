@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "schema_version": "1.0.0",
+  "feature_ordering": ["time_index", "lag_1"],
+  "split_ids": {
+    "train": ["d1", "d2", "d3", "d4", "d5", "d6"],
+    "validation": ["d7", "d8"],
+    "test": ["d9", "d10"]
+  },
+  "algorithm_settings": {
+    "model_type": "ols_trend_lag1",
+    "shuffle": false,
+    "fit_intercept": true,
+    "regularization_l2": 1e-06
+  }
+}

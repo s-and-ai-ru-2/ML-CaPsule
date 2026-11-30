@@ -1,0 +1,7 @@
+{
+  "unittest_command": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -m unittest discover -s course-labs/r41-t057 -p test_*.py -v",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "test_deliberate_expected_change_fails (test_pipeline.TestR41T057ConfigAndRegression.test_deliberate_expected_change_fails) ... ok\ntest_literal_fixture_and_chronological_splits (test_pipeline.TestR41T057ConfigAndRegression.test_literal_fixture_and_chronological_splits) ... ok\ntest_rejects_incompatible_input_shape (test_pipeline.TestR41T057ConfigAndRegression.test_rejects_incompatible_input_shape) ... ok\ntest_rejects_unknown_field_and_contradictory_settings (test_pipeline.TestR41T057ConfigAndRegression.test_rejects_unknown_field_and_contradictory_settings) ... ok\ntest_reloaded_config_reconstructs_exact_split_and_predictions (test_pipeline.TestR41T057ConfigAndRegression.test_reloaded_config_reconstructs_exact_split_and_predictions) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.011s\n\nOK\n",
+  "deliberate_mismatch_exited_nonzero": true
+}
