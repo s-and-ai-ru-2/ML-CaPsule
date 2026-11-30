@@ -1,0 +1,10 @@
+test_literal_deterministic_formula_fixture (test_pipeline.TestR41T049InputPerturbation.test_literal_deterministic_formula_fixture) ... ok
+test_record_order_perturbation_preserves_id_aligned_results (test_pipeline.TestR41T049InputPerturbation.test_record_order_perturbation_preserves_id_aligned_results) ... ok
+test_rejects_missing_field_and_shape_mismatch (test_pipeline.TestR41T049InputPerturbation.test_rejects_missing_field_and_shape_mismatch) ... ok
+test_rejects_unseen_non_numeric_token_and_temporal_split_violation (test_pipeline.TestR41T049InputPerturbation.test_rejects_unseen_non_numeric_token_and_temporal_split_violation) ... ok
+test_unfitted_model_and_empty_batch_rejected (test_pipeline.TestR41T049InputPerturbation.test_unfitted_model_and_empty_batch_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

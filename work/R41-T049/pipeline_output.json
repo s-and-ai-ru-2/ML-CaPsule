@@ -1,0 +1,134 @@
+{
+  "task": "R41-T049",
+  "project_section": "Avocado prices - regression",
+  "data_origin": "deterministic_formula_fixture_not_real_avocado_prices_data",
+  "claim_scope": "pipeline_interface_verification_only_not_real_world_or_clinical_performance",
+  "robustness_scope": "id_aligned_record_order_invariance_and_malformed_input_rejection_only_does_not_claim_broad_adversarial_robustness",
+  "runtime": {
+    "python_version": "3.14.7",
+    "device": "cpu",
+    "offline": true,
+    "seed": 42,
+    "external_dependencies": "none (Python standard library only)"
+  },
+  "valid_perturbation": {
+    "transformation": "physical_record_order_permutation_with_stable_ids",
+    "baseline_input_order": [
+      "r1",
+      "r2",
+      "r3",
+      "r4",
+      "r5",
+      "r6"
+    ],
+    "perturbed_input_order": [
+      "r4",
+      "r2",
+      "r3",
+      "r5",
+      "r1",
+      "r6"
+    ],
+    "temporal_split_preserved": true,
+    "baseline_params": {
+      "slope": 2.0,
+      "intercept": 1.0
+    },
+    "perturbed_params": {
+      "slope": 2.0,
+      "intercept": 1.0
+    },
+    "max_id_aligned_prediction_diff": 0.0,
+    "invariance_preserved": true,
+    "splits": {
+      "train": {
+        "input_row_order": [
+          "r1",
+          "r2",
+          "r3",
+          "r4"
+        ],
+        "aligned_record_ids": [
+          "r1",
+          "r2",
+          "r3",
+          "r4"
+        ],
+        "targets": [
+          1.0,
+          3.0,
+          5.0,
+          7.0
+        ],
+        "predictions": [
+          1.0,
+          3.0,
+          5.0,
+          7.0
+        ],
+        "prediction_shape": [
+          4
+        ],
+        "mae": 0.0
+      },
+      "validation": {
+        "input_row_order": [
+          "r5"
+        ],
+        "aligned_record_ids": [
+          "r5"
+        ],
+        "targets": [
+          9.0
+        ],
+        "predictions": [
+          9.0
+        ],
+        "prediction_shape": [
+          1
+        ],
+        "mae": 0.0
+      },
+      "test": {
+        "input_row_order": [
+          "r6"
+        ],
+        "aligned_record_ids": [
+          "r6"
+        ],
+        "targets": [
+          11.0
+        ],
+        "predictions": [
+          11.0
+        ],
+        "prediction_shape": [
+          1
+        ],
+        "mae": 0.0
+      }
+    }
+  },
+  "rejected_unsupported_inputs": {
+    "missing_field": {
+      "status": "rejected",
+      "error_type": "MissingFieldError",
+      "detail": "Row 0 missing required field(s): ['x2']"
+    },
+    "shape_mismatch": {
+      "status": "rejected",
+      "error_type": "ShapeMismatchError",
+      "detail": "Shape mismatch at row 0: expected 2 features (x1, x2), got 3"
+    },
+    "unseen_non_numeric_token": {
+      "status": "rejected",
+      "error_type": "InvalidFeatureValueError",
+      "detail": "Unsupported non-numeric token 'unseen_token' in field 'x1' for record 'r1'"
+    },
+    "temporal_order_randomization": {
+      "status": "rejected",
+      "error_type": "TemporalOrderError",
+      "detail": "Temporal order violation: training records must strictly precede validation and test records"
+    }
+  }
+}

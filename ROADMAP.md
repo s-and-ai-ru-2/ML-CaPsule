@@ -68,6 +68,7 @@
 | Weather Prediction | scikit-learn, regression | [View](./Weather%20Prediction) |
 | Diabetes Prediction | scikit-learn, classification | [View](./Diabetes%20Prediction) |
 | Housing_Prediction | Linear Regression, scikit-learn | [View](./Housing_Prediction) |
+| Course Lab R41-T049 (Avocado Prices Perturbation Check) | regression, robustness, unittest | [View](./course-labs/r41-t049) |
 | Medical Charges for Smokers and Non-smoker | regression, pandas | [View](./Medical%20Charges%20for%20Smokers%20and%20Non-smoker) |
 | Medical Insurance Cost Prediction | regression, scikit-learn | [View](./Medical%20Insurance%20Cost%20Prediction) |
 | GDP Prediction | regression, time series basics | [View](./GDP%20Prediction) |

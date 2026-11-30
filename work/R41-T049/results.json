@@ -1,0 +1,69 @@
+{
+  "task": "R41-T049",
+  "student": "Khyati Chandrakar (2601010186)",
+  "project_section": "Avocado prices - regression",
+  "data_origin": "deterministic_formula_fixture_not_real_avocado_prices_data",
+  "claim_scope": "pipeline_interface_verification_only_not_real_world_or_clinical_performance",
+  "robustness_scope": "id_aligned_record_order_invariance_and_malformed_input_rejection_only_does_not_claim_broad_adversarial_robustness",
+  "tool_versions": {
+    "python": "3.14.7",
+    "unittest": "Python 3.14.7 stdlib",
+    "git": "2.54.0 (Apple Git-157)",
+    "os": "Darwin 27.2.0 arm64",
+    "external_packages_required": "none (stdlib only)"
+  },
+  "inputs": {
+    "fixture_path": "course-labs/r41-t049/fixture.csv",
+    "schema": ["record_id", "x1", "x2", "target", "data_origin"],
+    "row_count": 6,
+    "x1": [0, 1, 2, 3, 4, 5],
+    "x2": [1, 1, 1, 1, 1, 1],
+    "target": [1, 3, 5, 7, 9, 11],
+    "split_design": {
+      "train": ["r1", "r2", "r3", "r4"],
+      "validation": ["r5"],
+      "test": ["r6"]
+    },
+    "seed": 42,
+    "baseline_input_order": ["r1", "r2", "r3", "r4", "r5", "r6"],
+    "perturbed_input_order": ["r4", "r2", "r3", "r5", "r1", "r6"]
+  },
+  "expected_vs_actual": [
+    {
+      "check": "test_count",
+      "expected": 5,
+      "actual": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "id_aligned_prediction_invariance",
+      "expected": 0.0,
+      "actual": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "temporal_split_preserved",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "check": "missing_field_and_shape_mismatch_rejected",
+      "expected": ["MissingFieldError", "ShapeMismatchError"],
+      "actual": ["MissingFieldError", "ShapeMismatchError"],
+      "status": "PASS"
+    },
+    {
+      "check": "unseen_token_and_temporal_randomization_rejected",
+      "expected": ["InvalidFeatureValueError", "TemporalOrderError"],
+      "actual": ["InvalidFeatureValueError", "TemporalOrderError"],
+      "status": "PASS"
+    },
+    {
+      "check": "deliberate_failure_exit_code",
+      "expected": "non-zero (1)",
+      "actual": 1,
+      "status": "PASS"
+    }
+  ]
+}
