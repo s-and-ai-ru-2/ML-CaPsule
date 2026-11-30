@@ -1,0 +1,112 @@
+{
+  "task_id": "R41-T033",
+  "data_origin": "synthetic",
+  "fixture_label": "deterministic_formula_fixture",
+  "pipeline_verification_only": true,
+  "expected": {
+    "training_mean_baseline_value": 4.0,
+    "validation_baseline_mae": 5.0,
+    "test_baseline_mae": 7.0,
+    "linear_model_test_mae": 0.0
+  },
+  "actual": {
+    "task_id": "R41-T033",
+    "fixture_label": "deterministic_formula_fixture",
+    "data_origin": "synthetic",
+    "pipeline_verification_only": true,
+    "fit_scope": "train_only",
+    "train_ids": [
+      "r1",
+      "r2",
+      "r3",
+      "r4"
+    ],
+    "validation_ids": [
+      "r5"
+    ],
+    "test_ids": [
+      "r6"
+    ],
+    "training_mean_baseline_value": 4.0,
+    "linear_model_weights": [
+      2.0,
+      1.0
+    ],
+    "evaluations": {
+      "train": {
+        "y_true": [
+          1.0,
+          3.0,
+          5.0,
+          7.0
+        ],
+        "baseline_predictions": [
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "baseline_metrics": {
+          "n": 4.0,
+          "mae": 2.0,
+          "rmse": 2.23606797749979
+        },
+        "linear_model_predictions": [
+          1.0,
+          3.0,
+          5.0,
+          7.0
+        ],
+        "linear_model_metrics": {
+          "n": 4.0,
+          "mae": 0.0,
+          "rmse": 0.0
+        }
+      },
+      "validation": {
+        "y_true": [
+          9.0
+        ],
+        "baseline_predictions": [
+          4.0
+        ],
+        "baseline_metrics": {
+          "n": 1.0,
+          "mae": 5.0,
+          "rmse": 5.0
+        },
+        "linear_model_predictions": [
+          9.0
+        ],
+        "linear_model_metrics": {
+          "n": 1.0,
+          "mae": 0.0,
+          "rmse": 0.0
+        }
+      },
+      "test": {
+        "y_true": [
+          11.0
+        ],
+        "baseline_predictions": [
+          4.0
+        ],
+        "baseline_metrics": {
+          "n": 1.0,
+          "mae": 7.0,
+          "rmse": 7.0
+        },
+        "linear_model_predictions": [
+          11.0
+        ],
+        "linear_model_metrics": {
+          "n": 1.0,
+          "mae": 0.0,
+          "rmse": 0.0
+        }
+      }
+    },
+    "disclaimer": "Synthetic deterministic formula fixture results are for pipeline verification only, not evidence of Palmer Penguins real-world or clinical performance."
+  },
+  "overlap_rejected": true
+}
