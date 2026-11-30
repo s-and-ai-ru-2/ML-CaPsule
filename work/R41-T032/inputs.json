@@ -1,0 +1,219 @@
+{
+  "task_id": "R41-T032",
+  "data_origin": "synthetic",
+  "pipeline_verification_only": true,
+  "literal_fixture": {
+    "fixture_name": "r41_t032_seeds_kmeans_synthetic_fixture",
+    "task_id": "R41-T032",
+    "target_section": "Seeds (UCI) - k-means",
+    "data_origin": "synthetic",
+    "is_synthetic": true,
+    "pipeline_verification_only": true,
+    "real_dataset_substitute": false,
+    "disclaimer": "Explicitly synthetic 6-point fixture for deterministic split-manifest and nearest-centroid pipeline verification only. Not a substitute for the UCI Seeds dataset and not evidence of real-world or clinical performance.",
+    "schema": {
+      "required_fields": [
+        "record_id",
+        "x1",
+        "x2"
+      ],
+      "optional_isolation_fields": [
+        "group_id",
+        "user_id",
+        "timestamp"
+      ]
+    },
+    "records": [
+      {
+        "record_id": "seed-01",
+        "x1": 0.0,
+        "x2": 0.0,
+        "group_id": "grp-a",
+        "timestamp": 1
+      },
+      {
+        "record_id": "seed-02",
+        "x1": 0.0,
+        "x2": 1.0,
+        "group_id": "grp-a",
+        "timestamp": 2
+      },
+      {
+        "record_id": "seed-03",
+        "x1": 1.0,
+        "x2": 0.0,
+        "group_id": "grp-b",
+        "timestamp": 3
+      },
+      {
+        "record_id": "seed-04",
+        "x1": 5.0,
+        "x2": 5.0,
+        "group_id": "grp-c",
+        "timestamp": 4
+      },
+      {
+        "record_id": "seed-05",
+        "x1": 5.0,
+        "x2": 6.0,
+        "group_id": "grp-d",
+        "timestamp": 5
+      },
+      {
+        "record_id": "seed-06",
+        "x1": 6.0,
+        "x2": 5.0,
+        "group_id": "grp-e",
+        "timestamp": 6
+      }
+    ],
+    "fixed_centroids": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        5.0,
+        5.0
+      ]
+    ],
+    "expected_nearest_centroid_assignments": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "synthetic_grouped_records": [
+    {
+      "record_id": "syn-seed-01",
+      "x1": 0.111541,
+      "x2": -0.379991,
+      "group_id": "grp-01",
+      "user_id": "usr-01",
+      "timestamp": 1
+    },
+    {
+      "record_id": "syn-seed-02",
+      "x1": -0.179977,
+      "x2": -0.221431,
+      "group_id": "grp-01",
+      "user_id": "usr-01",
+      "timestamp": 2
+    },
+    {
+      "record_id": "syn-seed-03",
+      "x1": 5.189177,
+      "x2": 5.14136,
+      "group_id": "grp-02",
+      "user_id": "usr-02",
+      "timestamp": 3
+    },
+    {
+      "record_id": "syn-seed-04",
+      "x1": 5.313744,
+      "x2": 4.669551,
+      "group_id": "grp-02",
+      "user_id": "usr-02",
+      "timestamp": 4
+    },
+    {
+      "record_id": "syn-seed-05",
+      "x1": -0.062463,
+      "x2": -0.376162,
+      "group_id": "grp-03",
+      "user_id": "usr-03",
+      "timestamp": 5
+    },
+    {
+      "record_id": "syn-seed-06",
+      "x1": -0.22509,
+      "x2": 0.004284,
+      "group_id": "grp-03",
+      "user_id": "usr-03",
+      "timestamp": 6
+    },
+    {
+      "record_id": "syn-seed-07",
+      "x1": 4.621229,
+      "x2": 4.75907,
+      "group_id": "grp-04",
+      "user_id": "usr-04",
+      "timestamp": 7
+    },
+    {
+      "record_id": "syn-seed-08",
+      "x1": 5.119908,
+      "x2": 5.035953,
+      "group_id": "grp-04",
+      "user_id": "usr-04",
+      "timestamp": 8
+    },
+    {
+      "record_id": "syn-seed-09",
+      "x1": -0.223648,
+      "x2": 0.071413,
+      "group_id": "grp-05",
+      "user_id": "usr-05",
+      "timestamp": 9
+    },
+    {
+      "record_id": "syn-seed-10",
+      "x1": 0.247544,
+      "x2": -0.394801,
+      "group_id": "grp-05",
+      "user_id": "usr-05",
+      "timestamp": 10
+    },
+    {
+      "record_id": "syn-seed-11",
+      "x1": 5.244655,
+      "x2": 5.158512,
+      "group_id": "grp-06",
+      "user_id": "usr-06",
+      "timestamp": 11
+    },
+    {
+      "record_id": "syn-seed-12",
+      "x1": 4.8722,
+      "x2": 4.724384,
+      "group_id": "grp-06",
+      "user_id": "usr-06",
+      "timestamp": 12
+    },
+    {
+      "record_id": "syn-seed-13",
+      "x1": 0.36577,
+      "x2": -0.130724,
+      "group_id": "grp-07",
+      "user_id": "usr-07",
+      "timestamp": 13
+    },
+    {
+      "record_id": "syn-seed-14",
+      "x1": -0.325803,
+      "x2": -0.322627,
+      "group_id": "grp-07",
+      "user_id": "usr-07",
+      "timestamp": 14
+    },
+    {
+      "record_id": "syn-seed-15",
+      "x1": 5.277995,
+      "x2": 5.082981,
+      "group_id": "grp-08",
+      "user_id": "usr-08",
+      "timestamp": 15
+    },
+    {
+      "record_id": "syn-seed-16",
+      "x1": 5.245703,
+      "x2": 5.183785,
+      "group_id": "grp-08",
+      "user_id": "usr-08",
+      "timestamp": 16
+    }
+  ]
+}
