@@ -1,0 +1,177 @@
+{
+  "task_id": "R41-T059",
+  "pipeline_verification_only": true,
+  "expected": {
+    "aligned_record_ids": [
+      "d1",
+      "d2",
+      "d3",
+      "d4",
+      "d5",
+      "d6",
+      "d7",
+      "d8",
+      "d9",
+      "d10"
+    ],
+    "permuted_matches_canonical": true,
+    "test_predictions": [
+      18.8,
+      17.8
+    ]
+  },
+  "actual": {
+    "canonical": {
+      "task_id": "R41-T059",
+      "is_synthetic": true,
+      "pipeline_verification_only": true,
+      "robustness_scope_note": "Verifies stated ID/timestamp alignment and strict input rejection only; not broad adversarial robustness.",
+      "aligned_record_ids": [
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5",
+        "d6",
+        "d7",
+        "d8",
+        "d9",
+        "d10"
+      ],
+      "splits": {
+        "train": [
+          "d1",
+          "d2",
+          "d3",
+          "d4",
+          "d5",
+          "d6"
+        ],
+        "validation": [
+          "d7",
+          "d8"
+        ],
+        "test": [
+          "d9",
+          "d10"
+        ]
+      },
+      "train_drift_per_day": 0.8,
+      "validation": {
+        "record_ids": [
+          "d7",
+          "d8"
+        ],
+        "actual_values": [
+          16.0,
+          18.0
+        ],
+        "predicted_values": [
+          14.8,
+          16.8
+        ],
+        "prediction_shape": [
+          2
+        ],
+        "mae": 1.2
+      },
+      "test": {
+        "record_ids": [
+          "d9",
+          "d10"
+        ],
+        "actual_values": [
+          17.0,
+          19.0
+        ],
+        "predicted_values": [
+          18.8,
+          17.8
+        ],
+        "prediction_shape": [
+          2
+        ],
+        "mae": 1.5
+      }
+    },
+    "permuted_after_alignment": {
+      "task_id": "R41-T059",
+      "is_synthetic": true,
+      "pipeline_verification_only": true,
+      "robustness_scope_note": "Verifies stated ID/timestamp alignment and strict input rejection only; not broad adversarial robustness.",
+      "aligned_record_ids": [
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5",
+        "d6",
+        "d7",
+        "d8",
+        "d9",
+        "d10"
+      ],
+      "splits": {
+        "train": [
+          "d1",
+          "d2",
+          "d3",
+          "d4",
+          "d5",
+          "d6"
+        ],
+        "validation": [
+          "d7",
+          "d8"
+        ],
+        "test": [
+          "d9",
+          "d10"
+        ]
+      },
+      "train_drift_per_day": 0.8,
+      "validation": {
+        "record_ids": [
+          "d7",
+          "d8"
+        ],
+        "actual_values": [
+          16.0,
+          18.0
+        ],
+        "predicted_values": [
+          14.8,
+          16.8
+        ],
+        "prediction_shape": [
+          2
+        ],
+        "mae": 1.2
+      },
+      "test": {
+        "record_ids": [
+          "d9",
+          "d10"
+        ],
+        "actual_values": [
+          17.0,
+          19.0
+        ],
+        "predicted_values": [
+          18.8,
+          17.8
+        ],
+        "prediction_shape": [
+          2
+        ],
+        "mae": 1.5
+      }
+    },
+    "exact_match": true
+  },
+  "checks": {
+    "unittest_returncode": 0,
+    "deliberate_mismatch_exited_nonzero": true,
+    "deliberate_mismatch_returncode": 1
+  }
+}
