@@ -1,0 +1,126 @@
+{
+  "task_id": "R41-T060",
+  "pipeline_verification_only": true,
+  "expected": {
+    "validation_labels": [
+      1
+    ],
+    "test_labels": [
+      0
+    ],
+    "max_reload_prob_diff_bound": 1e-12
+  },
+  "actual": {
+    "task_id": "R41-T060",
+    "is_synthetic": true,
+    "pipeline_verification_only": true,
+    "schema_version": "1.0.0",
+    "tolerance": 1e-12,
+    "max_reload_prob_diff": 0.0,
+    "splits": {
+      "train": [
+        "t1",
+        "t2",
+        "t3",
+        "t4"
+      ],
+      "validation": [
+        "t5"
+      ],
+      "test": [
+        "t6"
+      ]
+    },
+    "validation": {
+      "expected_labels": [
+        1
+      ],
+      "before_reload": {
+        "schema_version": "1.0.0",
+        "predicted_labels": [
+          1
+        ],
+        "prob_class_1": [
+          0.6666666666666666
+        ],
+        "prediction_shape": [
+          1
+        ],
+        "records": [
+          {
+            "record_id": "t5",
+            "predicted_label": 1,
+            "prob_class_1": 0.6666666666666666
+          }
+        ]
+      },
+      "after_reload": {
+        "schema_version": "1.0.0",
+        "predicted_labels": [
+          1
+        ],
+        "prob_class_1": [
+          0.6666666666666666
+        ],
+        "prediction_shape": [
+          1
+        ],
+        "records": [
+          {
+            "record_id": "t5",
+            "predicted_label": 1,
+            "prob_class_1": 0.6666666666666666
+          }
+        ]
+      }
+    },
+    "test": {
+      "expected_labels": [
+        0
+      ],
+      "before_reload": {
+        "schema_version": "1.0.0",
+        "predicted_labels": [
+          0
+        ],
+        "prob_class_1": [
+          0.3333333333333333
+        ],
+        "prediction_shape": [
+          1
+        ],
+        "records": [
+          {
+            "record_id": "t6",
+            "predicted_label": 0,
+            "prob_class_1": 0.3333333333333333
+          }
+        ]
+      },
+      "after_reload": {
+        "schema_version": "1.0.0",
+        "predicted_labels": [
+          0
+        ],
+        "prob_class_1": [
+          0.3333333333333333
+        ],
+        "prediction_shape": [
+          1
+        ],
+        "records": [
+          {
+            "record_id": "t6",
+            "predicted_label": 0,
+            "prob_class_1": 0.3333333333333333
+          }
+        ]
+      }
+    }
+  },
+  "checks": {
+    "unittest_returncode": 0,
+    "deliberate_mismatch_exited_nonzero": true,
+    "deliberate_mismatch_returncode": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task_id": "R41-T060",
+  "project_section": "20 Newsgroups - topic clustering",
+  "is_synthetic": true,
+  "data_notice": "SYNTHETIC PIPELINE VERIFICATION FIXTURE ONLY. Not a real newsgroup corpus; do not use for real-world or clinical performance claims.",
+  "schema": [
+    "record_id",
+    "text",
+    "label"
+  ],
+  "explicit_splits": {
+    "train": [
+      "t1",
+      "t2",
+      "t3",
+      "t4"
+    ],
+    "validation": [
+      "t5"
+    ],
+    "test": [
+      "t6"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "t1",
+      "text": "red apple",
+      "label": 1
+    },
+    {
+      "record_id": "t2",
+      "text": "green apple",
+      "label": 1
+    },
+    {
+      "record_id": "t3",
+      "text": "blue sky",
+      "label": 0
+    },
+    {
+      "record_id": "t4",
+      "text": "dark sky",
+      "label": 0
+    },
+    {
+      "record_id": "t5",
+      "text": "red fruit",
+      "label": 1
+    },
+    {
+      "record_id": "t6",
+      "text": "blue cloud",
+      "label": 0
+    }
+  ]
+}
