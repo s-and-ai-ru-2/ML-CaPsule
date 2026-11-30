@@ -186,6 +186,7 @@
 | recommendation_system | collaborative filtering, ML | [View](./recommendation_system) |
 | Sentiment analysis for depression based on social media posts | NLP, mental health ML | [View](./Sentiment%20analysis%20for%20depression%20based%20on%20social%20media%20posts) |
 | Sentiment-Analysis-on-IMDb-reviews | NLP, LSTM, sentiment | [View](./Sentiment-Analysis-on-IMDb-reviews) |
+| Course Lab R41-T042: IMDB Reviews (Leakage-Free Splitting) | deterministic split manifest, group/time isolation, synthetic verification | [View](./course-labs/r41-t042) |
 | Sign-Language-Translator | OpenCV, CNN, MediaPipe | [View](./Sign-Language-Translator) |
 | Skin Disease Predictor | CNN, medical imaging | [View](./Skin%20Disease%20Predictor) |
 | Smartphone processor classification | classification, hardware ML | [View](./Smartphone%20processor%20classification) |
