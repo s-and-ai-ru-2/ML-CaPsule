@@ -48,6 +48,7 @@
 | K Means Clustering | K-Means, unsupervised learning | [View](./K%20Means%20Clustering) |
 | Random Forest from scratch | Random Forest, ensemble | [View](./Random%20forest%20from%20scratch) |
 | Random forest test | Random Forest, scikit-learn | [View](./Random%20forest%20test) |
+| Course Lab R41-T044: Fashion-MNIST RF (Metric Correctness) | averaging, zero-denominator policy, 4x4 smoke fixture | [View](./course-labs/r41-t044) |
 | logistic_regression_scratch | Logistic Regression from scratch | [View](./logistic_regression_scratch) |
 | Naive Bayes Documentation | Naive Bayes, probability | [View](./Naive%20Bayes%20Documentation) |
 | Learning Rules In ANN | Neural network basics | [View](./Learning%20Rules%20In%20ANN) |

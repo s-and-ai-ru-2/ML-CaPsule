@@ -1,0 +1,81 @@
+{
+  "fixture_name": "fashion_mnist_rf_cpu_smoke_fixture",
+  "fixture_label": "synthetic_4x4_grayscale_smoke_fixture",
+  "is_synthetic": true,
+  "pipeline_verification_only": true,
+  "disclaimer": "CPU smoke fixture of six synthetic 4x4 grayscale images for metric correctness verification only; not Fashion-MNIST and not evidence of real-world image classification performance.",
+  "schema": ["record_id", "group_id", "pixels", "label"],
+  "splits": {
+    "train": ["img1", "img4"],
+    "validation": ["img2", "img5"],
+    "test": ["img3", "img6"]
+  },
+  "records": [
+    {
+      "record_id": "img1",
+      "group_id": "g1",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "img2",
+      "group_id": "g2",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "img3",
+      "group_id": "g3",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "img4",
+      "group_id": "g4",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "img5",
+      "group_id": "g5",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "img6",
+      "group_id": "g6",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    }
+  ]
+}
