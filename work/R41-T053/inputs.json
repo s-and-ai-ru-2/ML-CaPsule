@@ -1,0 +1,22 @@
+{
+  "description": "Synthetic deterministic formula fixture; not Laptop prices data",
+  "formula": "target = 2*x1 + 1",
+  "rows": [
+    {"record_id": "r1", "x1": 0, "x2": 1, "target": 1},
+    {"record_id": "r2", "x1": 1, "x2": 1, "target": 3},
+    {"record_id": "r3", "x1": 2, "x2": 1, "target": 5},
+    {"record_id": "r4", "x1": 3, "x2": 1, "target": 7},
+    {"record_id": "r5", "x1": 4, "x2": 1, "target": 9},
+    {"record_id": "r6", "x1": 5, "x2": 1, "target": 11}
+  ],
+  "splits": {
+    "train": ["r1", "r2", "r3", "r4"],
+    "validation": ["r5"],
+    "test": ["r6"]
+  },
+  "expected_training_mean": 4.0,
+  "expected_validation_prediction": 4.0,
+  "expected_validation_mae": 5.0,
+  "expected_test_prediction": 4.0,
+  "expected_test_mae": 7.0
+}
