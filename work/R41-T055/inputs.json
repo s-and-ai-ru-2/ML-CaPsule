@@ -1,0 +1,18 @@
+{
+  "description": "Six synthetic points; not Wholesale customers data",
+  "schema": ["record_id", "x1", "x2"],
+  "points": [
+    {"record_id": "c1", "x1": 0, "x2": 0, "split": "train"},
+    {"record_id": "c2", "x1": 0, "x2": 1, "split": "train"},
+    {"record_id": "c3", "x1": 1, "x2": 0, "split": "train"},
+    {"record_id": "c4", "x1": 5, "x2": 5, "split": "train"},
+    {"record_id": "c5", "x1": 5, "x2": 6, "split": "validation"},
+    {"record_id": "c6", "x1": 6, "x2": 5, "split": "test"}
+  ],
+  "centroids": [[0, 0], [5, 5]],
+  "expected_assignments": [0, 0, 0, 1, 1, 1],
+  "expected_training_means": [1.5, 1.5],
+  "expected_population_standard_deviations": ["sqrt(4.25)", "sqrt(4.25)"],
+  "expected_transformed_shape": [6, 2],
+  "expected_transformed_dtype": "float64"
+}
